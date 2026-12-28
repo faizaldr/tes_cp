@@ -1,0 +1,5392 @@
+[
+  {
+    "id": "twk-001",
+    "question_code": "TWK-001",
+    "category": "TWK",
+    "subcategory": "Pancasila",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Dalam rapat warga, keputusan bersama tetap menghormati perbedaan. Sikap ini paling mencerminkan nilai … (latihan 1)",
+    "options": [
+      {
+        "id": "twk-001-A",
+        "label": "A",
+        "text": "Persatuan dalam keberagaman",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-001-B",
+        "label": "B",
+        "text": "Kepentingan pribadi",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-001-C",
+        "label": "C",
+        "text": "Pemaksaan pendapat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-001-D",
+        "label": "D",
+        "text": "Pengutamaan kelompok sendiri",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-001-E",
+        "label": "E",
+        "text": "Penghindaran musyawarah",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Menghargai perbedaan dan menjaga persatuan sejalan dengan nilai kebangsaan.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-002",
+    "question_code": "TWK-002",
+    "category": "TWK",
+    "subcategory": "UUD 1945",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Pelayanan publik yang setara tanpa membedakan latar belakang warga mencerminkan prinsip … (latihan 2)",
+    "options": [
+      {
+        "id": "twk-002-A",
+        "label": "A",
+        "text": "Persamaan kedudukan warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-002-B",
+        "label": "B",
+        "text": "Pembatasan hak tanpa dasar",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-002-C",
+        "label": "C",
+        "text": "Diskriminasi administratif",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-002-D",
+        "label": "D",
+        "text": "Pelayanan berdasarkan kedekatan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-002-E",
+        "label": "E",
+        "text": "Pengabaian kewajiban negara",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Hak warga dan pelayanan publik harus dijalankan secara adil sesuai hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-003",
+    "question_code": "TWK-003",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Seorang ASN menemukan kesalahan pada laporan yang telah ia kirim. Tindakan paling berintegritas adalah … (latihan 3)",
+    "options": [
+      {
+        "id": "twk-003-A",
+        "label": "A",
+        "text": "Mengakui dan segera memperbaiki kesalahan",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-003-B",
+        "label": "B",
+        "text": "Menyembunyikan laporan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-003-C",
+        "label": "C",
+        "text": "Menyalahkan rekan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-003-D",
+        "label": "D",
+        "text": "Menghapus bukti",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-003-E",
+        "label": "E",
+        "text": "Menunggu sampai diketahui orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Integritas menuntut kejujuran, tanggung jawab, dan koreksi terbuka.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-004",
+    "question_code": "TWK-004",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Ketika menerima tugas lintas daerah, aparatur sebaiknya … (latihan 4)",
+    "options": [
+      {
+        "id": "twk-004-A",
+        "label": "A",
+        "text": "Memberikan layanan setara kepada seluruh warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-004-B",
+        "label": "B",
+        "text": "Mendahulukan warga dari daerah asalnya",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-004-C",
+        "label": "C",
+        "text": "Menolak warga dari daerah lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-004-D",
+        "label": "D",
+        "text": "Mengutamakan kepentingan kelompok",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-004-E",
+        "label": "E",
+        "text": "Mengabaikan standar layanan",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nasionalisme dalam pelayanan publik mengutamakan kepentingan bangsa dan kesetaraan warga.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-005",
+    "question_code": "TWK-005",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Partisipasi warga dalam menjaga ketertiban lingkungan merupakan contoh … (latihan 5)",
+    "options": [
+      {
+        "id": "twk-005-A",
+        "label": "A",
+        "text": "Kontribusi bela negara sesuai peran warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-005-B",
+        "label": "B",
+        "text": "Pengambilalihan tugas pengadilan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-005-C",
+        "label": "C",
+        "text": "Pembatasan hak orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-005-D",
+        "label": "D",
+        "text": "Pemisahan diri dari masyarakat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-005-E",
+        "label": "E",
+        "text": "Pengabaian tanggung jawab sosial",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Bela negara dilakukan sesuai kapasitas dan ketentuan hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-006",
+    "question_code": "TWK-006",
+    "category": "TWK",
+    "subcategory": "Pancasila",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Dalam rapat warga, keputusan bersama tetap menghormati perbedaan. Sikap ini paling mencerminkan nilai … (latihan 6)",
+    "options": [
+      {
+        "id": "twk-006-A",
+        "label": "A",
+        "text": "Persatuan dalam keberagaman",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-006-B",
+        "label": "B",
+        "text": "Kepentingan pribadi",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-006-C",
+        "label": "C",
+        "text": "Pemaksaan pendapat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-006-D",
+        "label": "D",
+        "text": "Pengutamaan kelompok sendiri",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-006-E",
+        "label": "E",
+        "text": "Penghindaran musyawarah",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Menghargai perbedaan dan menjaga persatuan sejalan dengan nilai kebangsaan.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-007",
+    "question_code": "TWK-007",
+    "category": "TWK",
+    "subcategory": "UUD 1945",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Pelayanan publik yang setara tanpa membedakan latar belakang warga mencerminkan prinsip … (latihan 7)",
+    "options": [
+      {
+        "id": "twk-007-A",
+        "label": "A",
+        "text": "Persamaan kedudukan warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-007-B",
+        "label": "B",
+        "text": "Pembatasan hak tanpa dasar",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-007-C",
+        "label": "C",
+        "text": "Diskriminasi administratif",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-007-D",
+        "label": "D",
+        "text": "Pelayanan berdasarkan kedekatan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-007-E",
+        "label": "E",
+        "text": "Pengabaian kewajiban negara",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Hak warga dan pelayanan publik harus dijalankan secara adil sesuai hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-008",
+    "question_code": "TWK-008",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Seorang ASN menemukan kesalahan pada laporan yang telah ia kirim. Tindakan paling berintegritas adalah … (latihan 8)",
+    "options": [
+      {
+        "id": "twk-008-A",
+        "label": "A",
+        "text": "Mengakui dan segera memperbaiki kesalahan",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-008-B",
+        "label": "B",
+        "text": "Menyembunyikan laporan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-008-C",
+        "label": "C",
+        "text": "Menyalahkan rekan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-008-D",
+        "label": "D",
+        "text": "Menghapus bukti",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-008-E",
+        "label": "E",
+        "text": "Menunggu sampai diketahui orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Integritas menuntut kejujuran, tanggung jawab, dan koreksi terbuka.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-009",
+    "question_code": "TWK-009",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Ketika menerima tugas lintas daerah, aparatur sebaiknya … (latihan 9)",
+    "options": [
+      {
+        "id": "twk-009-A",
+        "label": "A",
+        "text": "Memberikan layanan setara kepada seluruh warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-009-B",
+        "label": "B",
+        "text": "Mendahulukan warga dari daerah asalnya",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-009-C",
+        "label": "C",
+        "text": "Menolak warga dari daerah lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-009-D",
+        "label": "D",
+        "text": "Mengutamakan kepentingan kelompok",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-009-E",
+        "label": "E",
+        "text": "Mengabaikan standar layanan",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nasionalisme dalam pelayanan publik mengutamakan kepentingan bangsa dan kesetaraan warga.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-010",
+    "question_code": "TWK-010",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Partisipasi warga dalam menjaga ketertiban lingkungan merupakan contoh … (latihan 10)",
+    "options": [
+      {
+        "id": "twk-010-A",
+        "label": "A",
+        "text": "Kontribusi bela negara sesuai peran warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-010-B",
+        "label": "B",
+        "text": "Pengambilalihan tugas pengadilan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-010-C",
+        "label": "C",
+        "text": "Pembatasan hak orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-010-D",
+        "label": "D",
+        "text": "Pemisahan diri dari masyarakat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-010-E",
+        "label": "E",
+        "text": "Pengabaian tanggung jawab sosial",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Bela negara dilakukan sesuai kapasitas dan ketentuan hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-011",
+    "question_code": "TWK-011",
+    "category": "TWK",
+    "subcategory": "Pancasila",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Dalam rapat warga, keputusan bersama tetap menghormati perbedaan. Sikap ini paling mencerminkan nilai … (latihan 11)",
+    "options": [
+      {
+        "id": "twk-011-A",
+        "label": "A",
+        "text": "Persatuan dalam keberagaman",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-011-B",
+        "label": "B",
+        "text": "Kepentingan pribadi",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-011-C",
+        "label": "C",
+        "text": "Pemaksaan pendapat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-011-D",
+        "label": "D",
+        "text": "Pengutamaan kelompok sendiri",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-011-E",
+        "label": "E",
+        "text": "Penghindaran musyawarah",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Menghargai perbedaan dan menjaga persatuan sejalan dengan nilai kebangsaan.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-012",
+    "question_code": "TWK-012",
+    "category": "TWK",
+    "subcategory": "UUD 1945",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Pelayanan publik yang setara tanpa membedakan latar belakang warga mencerminkan prinsip … (latihan 12)",
+    "options": [
+      {
+        "id": "twk-012-A",
+        "label": "A",
+        "text": "Persamaan kedudukan warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-012-B",
+        "label": "B",
+        "text": "Pembatasan hak tanpa dasar",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-012-C",
+        "label": "C",
+        "text": "Diskriminasi administratif",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-012-D",
+        "label": "D",
+        "text": "Pelayanan berdasarkan kedekatan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-012-E",
+        "label": "E",
+        "text": "Pengabaian kewajiban negara",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Hak warga dan pelayanan publik harus dijalankan secara adil sesuai hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-013",
+    "question_code": "TWK-013",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Seorang ASN menemukan kesalahan pada laporan yang telah ia kirim. Tindakan paling berintegritas adalah … (latihan 13)",
+    "options": [
+      {
+        "id": "twk-013-A",
+        "label": "A",
+        "text": "Mengakui dan segera memperbaiki kesalahan",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-013-B",
+        "label": "B",
+        "text": "Menyembunyikan laporan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-013-C",
+        "label": "C",
+        "text": "Menyalahkan rekan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-013-D",
+        "label": "D",
+        "text": "Menghapus bukti",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-013-E",
+        "label": "E",
+        "text": "Menunggu sampai diketahui orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Integritas menuntut kejujuran, tanggung jawab, dan koreksi terbuka.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-014",
+    "question_code": "TWK-014",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Ketika menerima tugas lintas daerah, aparatur sebaiknya … (latihan 14)",
+    "options": [
+      {
+        "id": "twk-014-A",
+        "label": "A",
+        "text": "Memberikan layanan setara kepada seluruh warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-014-B",
+        "label": "B",
+        "text": "Mendahulukan warga dari daerah asalnya",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-014-C",
+        "label": "C",
+        "text": "Menolak warga dari daerah lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-014-D",
+        "label": "D",
+        "text": "Mengutamakan kepentingan kelompok",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-014-E",
+        "label": "E",
+        "text": "Mengabaikan standar layanan",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nasionalisme dalam pelayanan publik mengutamakan kepentingan bangsa dan kesetaraan warga.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-015",
+    "question_code": "TWK-015",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Partisipasi warga dalam menjaga ketertiban lingkungan merupakan contoh … (latihan 15)",
+    "options": [
+      {
+        "id": "twk-015-A",
+        "label": "A",
+        "text": "Kontribusi bela negara sesuai peran warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-015-B",
+        "label": "B",
+        "text": "Pengambilalihan tugas pengadilan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-015-C",
+        "label": "C",
+        "text": "Pembatasan hak orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-015-D",
+        "label": "D",
+        "text": "Pemisahan diri dari masyarakat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-015-E",
+        "label": "E",
+        "text": "Pengabaian tanggung jawab sosial",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Bela negara dilakukan sesuai kapasitas dan ketentuan hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-016",
+    "question_code": "TWK-016",
+    "category": "TWK",
+    "subcategory": "Pancasila",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Dalam rapat warga, keputusan bersama tetap menghormati perbedaan. Sikap ini paling mencerminkan nilai … (latihan 16)",
+    "options": [
+      {
+        "id": "twk-016-A",
+        "label": "A",
+        "text": "Persatuan dalam keberagaman",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-016-B",
+        "label": "B",
+        "text": "Kepentingan pribadi",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-016-C",
+        "label": "C",
+        "text": "Pemaksaan pendapat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-016-D",
+        "label": "D",
+        "text": "Pengutamaan kelompok sendiri",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-016-E",
+        "label": "E",
+        "text": "Penghindaran musyawarah",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Menghargai perbedaan dan menjaga persatuan sejalan dengan nilai kebangsaan.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-017",
+    "question_code": "TWK-017",
+    "category": "TWK",
+    "subcategory": "UUD 1945",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Pelayanan publik yang setara tanpa membedakan latar belakang warga mencerminkan prinsip … (latihan 17)",
+    "options": [
+      {
+        "id": "twk-017-A",
+        "label": "A",
+        "text": "Persamaan kedudukan warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-017-B",
+        "label": "B",
+        "text": "Pembatasan hak tanpa dasar",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-017-C",
+        "label": "C",
+        "text": "Diskriminasi administratif",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-017-D",
+        "label": "D",
+        "text": "Pelayanan berdasarkan kedekatan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-017-E",
+        "label": "E",
+        "text": "Pengabaian kewajiban negara",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Hak warga dan pelayanan publik harus dijalankan secara adil sesuai hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-018",
+    "question_code": "TWK-018",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Seorang ASN menemukan kesalahan pada laporan yang telah ia kirim. Tindakan paling berintegritas adalah … (latihan 18)",
+    "options": [
+      {
+        "id": "twk-018-A",
+        "label": "A",
+        "text": "Mengakui dan segera memperbaiki kesalahan",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-018-B",
+        "label": "B",
+        "text": "Menyembunyikan laporan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-018-C",
+        "label": "C",
+        "text": "Menyalahkan rekan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-018-D",
+        "label": "D",
+        "text": "Menghapus bukti",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-018-E",
+        "label": "E",
+        "text": "Menunggu sampai diketahui orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Integritas menuntut kejujuran, tanggung jawab, dan koreksi terbuka.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-019",
+    "question_code": "TWK-019",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Ketika menerima tugas lintas daerah, aparatur sebaiknya … (latihan 19)",
+    "options": [
+      {
+        "id": "twk-019-A",
+        "label": "A",
+        "text": "Memberikan layanan setara kepada seluruh warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-019-B",
+        "label": "B",
+        "text": "Mendahulukan warga dari daerah asalnya",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-019-C",
+        "label": "C",
+        "text": "Menolak warga dari daerah lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-019-D",
+        "label": "D",
+        "text": "Mengutamakan kepentingan kelompok",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-019-E",
+        "label": "E",
+        "text": "Mengabaikan standar layanan",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nasionalisme dalam pelayanan publik mengutamakan kepentingan bangsa dan kesetaraan warga.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-020",
+    "question_code": "TWK-020",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Partisipasi warga dalam menjaga ketertiban lingkungan merupakan contoh … (latihan 20)",
+    "options": [
+      {
+        "id": "twk-020-A",
+        "label": "A",
+        "text": "Kontribusi bela negara sesuai peran warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-020-B",
+        "label": "B",
+        "text": "Pengambilalihan tugas pengadilan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-020-C",
+        "label": "C",
+        "text": "Pembatasan hak orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-020-D",
+        "label": "D",
+        "text": "Pemisahan diri dari masyarakat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-020-E",
+        "label": "E",
+        "text": "Pengabaian tanggung jawab sosial",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Bela negara dilakukan sesuai kapasitas dan ketentuan hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-021",
+    "question_code": "TWK-021",
+    "category": "TWK",
+    "subcategory": "Pancasila",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Dalam rapat warga, keputusan bersama tetap menghormati perbedaan. Sikap ini paling mencerminkan nilai … (latihan 21)",
+    "options": [
+      {
+        "id": "twk-021-A",
+        "label": "A",
+        "text": "Persatuan dalam keberagaman",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-021-B",
+        "label": "B",
+        "text": "Kepentingan pribadi",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-021-C",
+        "label": "C",
+        "text": "Pemaksaan pendapat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-021-D",
+        "label": "D",
+        "text": "Pengutamaan kelompok sendiri",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-021-E",
+        "label": "E",
+        "text": "Penghindaran musyawarah",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Menghargai perbedaan dan menjaga persatuan sejalan dengan nilai kebangsaan.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-022",
+    "question_code": "TWK-022",
+    "category": "TWK",
+    "subcategory": "UUD 1945",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Pelayanan publik yang setara tanpa membedakan latar belakang warga mencerminkan prinsip … (latihan 22)",
+    "options": [
+      {
+        "id": "twk-022-A",
+        "label": "A",
+        "text": "Persamaan kedudukan warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-022-B",
+        "label": "B",
+        "text": "Pembatasan hak tanpa dasar",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-022-C",
+        "label": "C",
+        "text": "Diskriminasi administratif",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-022-D",
+        "label": "D",
+        "text": "Pelayanan berdasarkan kedekatan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-022-E",
+        "label": "E",
+        "text": "Pengabaian kewajiban negara",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Hak warga dan pelayanan publik harus dijalankan secara adil sesuai hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-023",
+    "question_code": "TWK-023",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Seorang ASN menemukan kesalahan pada laporan yang telah ia kirim. Tindakan paling berintegritas adalah … (latihan 23)",
+    "options": [
+      {
+        "id": "twk-023-A",
+        "label": "A",
+        "text": "Mengakui dan segera memperbaiki kesalahan",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-023-B",
+        "label": "B",
+        "text": "Menyembunyikan laporan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-023-C",
+        "label": "C",
+        "text": "Menyalahkan rekan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-023-D",
+        "label": "D",
+        "text": "Menghapus bukti",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-023-E",
+        "label": "E",
+        "text": "Menunggu sampai diketahui orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Integritas menuntut kejujuran, tanggung jawab, dan koreksi terbuka.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-024",
+    "question_code": "TWK-024",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Ketika menerima tugas lintas daerah, aparatur sebaiknya … (latihan 24)",
+    "options": [
+      {
+        "id": "twk-024-A",
+        "label": "A",
+        "text": "Memberikan layanan setara kepada seluruh warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-024-B",
+        "label": "B",
+        "text": "Mendahulukan warga dari daerah asalnya",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-024-C",
+        "label": "C",
+        "text": "Menolak warga dari daerah lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-024-D",
+        "label": "D",
+        "text": "Mengutamakan kepentingan kelompok",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-024-E",
+        "label": "E",
+        "text": "Mengabaikan standar layanan",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nasionalisme dalam pelayanan publik mengutamakan kepentingan bangsa dan kesetaraan warga.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-025",
+    "question_code": "TWK-025",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Partisipasi warga dalam menjaga ketertiban lingkungan merupakan contoh … (latihan 25)",
+    "options": [
+      {
+        "id": "twk-025-A",
+        "label": "A",
+        "text": "Kontribusi bela negara sesuai peran warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-025-B",
+        "label": "B",
+        "text": "Pengambilalihan tugas pengadilan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-025-C",
+        "label": "C",
+        "text": "Pembatasan hak orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-025-D",
+        "label": "D",
+        "text": "Pemisahan diri dari masyarakat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-025-E",
+        "label": "E",
+        "text": "Pengabaian tanggung jawab sosial",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Bela negara dilakukan sesuai kapasitas dan ketentuan hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-026",
+    "question_code": "TWK-026",
+    "category": "TWK",
+    "subcategory": "Pancasila",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Dalam rapat warga, keputusan bersama tetap menghormati perbedaan. Sikap ini paling mencerminkan nilai … (latihan 26)",
+    "options": [
+      {
+        "id": "twk-026-A",
+        "label": "A",
+        "text": "Persatuan dalam keberagaman",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-026-B",
+        "label": "B",
+        "text": "Kepentingan pribadi",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-026-C",
+        "label": "C",
+        "text": "Pemaksaan pendapat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-026-D",
+        "label": "D",
+        "text": "Pengutamaan kelompok sendiri",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-026-E",
+        "label": "E",
+        "text": "Penghindaran musyawarah",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Menghargai perbedaan dan menjaga persatuan sejalan dengan nilai kebangsaan.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-027",
+    "question_code": "TWK-027",
+    "category": "TWK",
+    "subcategory": "UUD 1945",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Pelayanan publik yang setara tanpa membedakan latar belakang warga mencerminkan prinsip … (latihan 27)",
+    "options": [
+      {
+        "id": "twk-027-A",
+        "label": "A",
+        "text": "Persamaan kedudukan warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-027-B",
+        "label": "B",
+        "text": "Pembatasan hak tanpa dasar",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-027-C",
+        "label": "C",
+        "text": "Diskriminasi administratif",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-027-D",
+        "label": "D",
+        "text": "Pelayanan berdasarkan kedekatan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-027-E",
+        "label": "E",
+        "text": "Pengabaian kewajiban negara",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Hak warga dan pelayanan publik harus dijalankan secara adil sesuai hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-028",
+    "question_code": "TWK-028",
+    "category": "TWK",
+    "subcategory": "Integritas",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Seorang ASN menemukan kesalahan pada laporan yang telah ia kirim. Tindakan paling berintegritas adalah … (latihan 28)",
+    "options": [
+      {
+        "id": "twk-028-A",
+        "label": "A",
+        "text": "Mengakui dan segera memperbaiki kesalahan",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-028-B",
+        "label": "B",
+        "text": "Menyembunyikan laporan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-028-C",
+        "label": "C",
+        "text": "Menyalahkan rekan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-028-D",
+        "label": "D",
+        "text": "Menghapus bukti",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-028-E",
+        "label": "E",
+        "text": "Menunggu sampai diketahui orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Integritas menuntut kejujuran, tanggung jawab, dan koreksi terbuka.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-029",
+    "question_code": "TWK-029",
+    "category": "TWK",
+    "subcategory": "Nasionalisme",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Ketika menerima tugas lintas daerah, aparatur sebaiknya … (latihan 29)",
+    "options": [
+      {
+        "id": "twk-029-A",
+        "label": "A",
+        "text": "Memberikan layanan setara kepada seluruh warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-029-B",
+        "label": "B",
+        "text": "Mendahulukan warga dari daerah asalnya",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-029-C",
+        "label": "C",
+        "text": "Menolak warga dari daerah lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-029-D",
+        "label": "D",
+        "text": "Mengutamakan kepentingan kelompok",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-029-E",
+        "label": "E",
+        "text": "Mengabaikan standar layanan",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nasionalisme dalam pelayanan publik mengutamakan kepentingan bangsa dan kesetaraan warga.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "twk-030",
+    "question_code": "TWK-030",
+    "category": "TWK",
+    "subcategory": "Bela Negara",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Partisipasi warga dalam menjaga ketertiban lingkungan merupakan contoh … (latihan 30)",
+    "options": [
+      {
+        "id": "twk-030-A",
+        "label": "A",
+        "text": "Kontribusi bela negara sesuai peran warga",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "twk-030-B",
+        "label": "B",
+        "text": "Pengambilalihan tugas pengadilan",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-030-C",
+        "label": "C",
+        "text": "Pembatasan hak orang lain",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-030-D",
+        "label": "D",
+        "text": "Pemisahan diri dari masyarakat",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "twk-030-E",
+        "label": "E",
+        "text": "Pengabaian tanggung jawab sosial",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Bela negara dilakukan sesuai kapasitas dan ketentuan hukum.",
+    "reference_source": "Materi edukasi demonstrasi; verifikasi peraturan resmi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-001",
+    "question_code": "TIU-001",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 2, 4, 6, 8, …",
+    "options": [
+      {
+        "id": "tiu-001-A",
+        "label": "A",
+        "text": "10",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-001-B",
+        "label": "B",
+        "text": "12",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-001-C",
+        "label": "C",
+        "text": "8",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-001-D",
+        "label": "D",
+        "text": "14",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-001-E",
+        "label": "E",
+        "text": "6",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 2; suku berikutnya adalah 10.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-002",
+    "question_code": "TIU-002",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 3, 6, 9, 12, …",
+    "options": [
+      {
+        "id": "tiu-002-A",
+        "label": "A",
+        "text": "15",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-002-B",
+        "label": "B",
+        "text": "17",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-002-C",
+        "label": "C",
+        "text": "13",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-002-D",
+        "label": "D",
+        "text": "19",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-002-E",
+        "label": "E",
+        "text": "11",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 3; suku berikutnya adalah 15.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-003",
+    "question_code": "TIU-003",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 4, 8, 12, 16, …",
+    "options": [
+      {
+        "id": "tiu-003-A",
+        "label": "A",
+        "text": "20",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-003-B",
+        "label": "B",
+        "text": "22",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-003-C",
+        "label": "C",
+        "text": "18",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-003-D",
+        "label": "D",
+        "text": "24",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-003-E",
+        "label": "E",
+        "text": "16",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 4; suku berikutnya adalah 20.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-004",
+    "question_code": "TIU-004",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 5, 10, 15, 20, …",
+    "options": [
+      {
+        "id": "tiu-004-A",
+        "label": "A",
+        "text": "25",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-004-B",
+        "label": "B",
+        "text": "27",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-004-C",
+        "label": "C",
+        "text": "23",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-004-D",
+        "label": "D",
+        "text": "29",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-004-E",
+        "label": "E",
+        "text": "21",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 5; suku berikutnya adalah 25.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-005",
+    "question_code": "TIU-005",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 6, 12, 18, 24, …",
+    "options": [
+      {
+        "id": "tiu-005-A",
+        "label": "A",
+        "text": "30",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-005-B",
+        "label": "B",
+        "text": "32",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-005-C",
+        "label": "C",
+        "text": "28",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-005-D",
+        "label": "D",
+        "text": "34",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-005-E",
+        "label": "E",
+        "text": "26",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 6; suku berikutnya adalah 30.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-006",
+    "question_code": "TIU-006",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 7, 14, 21, 28, …",
+    "options": [
+      {
+        "id": "tiu-006-A",
+        "label": "A",
+        "text": "35",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-006-B",
+        "label": "B",
+        "text": "37",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-006-C",
+        "label": "C",
+        "text": "33",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-006-D",
+        "label": "D",
+        "text": "39",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-006-E",
+        "label": "E",
+        "text": "31",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 7; suku berikutnya adalah 35.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-007",
+    "question_code": "TIU-007",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 8, 16, 24, 32, …",
+    "options": [
+      {
+        "id": "tiu-007-A",
+        "label": "A",
+        "text": "40",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-007-B",
+        "label": "B",
+        "text": "42",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-007-C",
+        "label": "C",
+        "text": "38",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-007-D",
+        "label": "D",
+        "text": "44",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-007-E",
+        "label": "E",
+        "text": "36",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 8; suku berikutnya adalah 40.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-008",
+    "question_code": "TIU-008",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 9, 11, 13, 15, …",
+    "options": [
+      {
+        "id": "tiu-008-A",
+        "label": "A",
+        "text": "17",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-008-B",
+        "label": "B",
+        "text": "19",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-008-C",
+        "label": "C",
+        "text": "15",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-008-D",
+        "label": "D",
+        "text": "21",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-008-E",
+        "label": "E",
+        "text": "13",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 2; suku berikutnya adalah 17.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-009",
+    "question_code": "TIU-009",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 10, 13, 16, 19, …",
+    "options": [
+      {
+        "id": "tiu-009-A",
+        "label": "A",
+        "text": "22",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-009-B",
+        "label": "B",
+        "text": "24",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-009-C",
+        "label": "C",
+        "text": "20",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-009-D",
+        "label": "D",
+        "text": "26",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-009-E",
+        "label": "E",
+        "text": "18",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 3; suku berikutnya adalah 22.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-010",
+    "question_code": "TIU-010",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 2, 6, 10, 14, …",
+    "options": [
+      {
+        "id": "tiu-010-A",
+        "label": "A",
+        "text": "18",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-010-B",
+        "label": "B",
+        "text": "20",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-010-C",
+        "label": "C",
+        "text": "16",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-010-D",
+        "label": "D",
+        "text": "22",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-010-E",
+        "label": "E",
+        "text": "14",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 4; suku berikutnya adalah 18.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-011",
+    "question_code": "TIU-011",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 3, 8, 13, 18, …",
+    "options": [
+      {
+        "id": "tiu-011-A",
+        "label": "A",
+        "text": "23",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-011-B",
+        "label": "B",
+        "text": "25",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-011-C",
+        "label": "C",
+        "text": "21",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-011-D",
+        "label": "D",
+        "text": "27",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-011-E",
+        "label": "E",
+        "text": "19",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 5; suku berikutnya adalah 23.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-012",
+    "question_code": "TIU-012",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 4, 10, 16, 22, …",
+    "options": [
+      {
+        "id": "tiu-012-A",
+        "label": "A",
+        "text": "28",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-012-B",
+        "label": "B",
+        "text": "30",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-012-C",
+        "label": "C",
+        "text": "26",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-012-D",
+        "label": "D",
+        "text": "32",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-012-E",
+        "label": "E",
+        "text": "24",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 6; suku berikutnya adalah 28.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-013",
+    "question_code": "TIU-013",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 5, 12, 19, 26, …",
+    "options": [
+      {
+        "id": "tiu-013-A",
+        "label": "A",
+        "text": "33",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-013-B",
+        "label": "B",
+        "text": "35",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-013-C",
+        "label": "C",
+        "text": "31",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-013-D",
+        "label": "D",
+        "text": "37",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-013-E",
+        "label": "E",
+        "text": "29",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 7; suku berikutnya adalah 33.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-014",
+    "question_code": "TIU-014",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 6, 14, 22, 30, …",
+    "options": [
+      {
+        "id": "tiu-014-A",
+        "label": "A",
+        "text": "38",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-014-B",
+        "label": "B",
+        "text": "40",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-014-C",
+        "label": "C",
+        "text": "36",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-014-D",
+        "label": "D",
+        "text": "42",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-014-E",
+        "label": "E",
+        "text": "34",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 8; suku berikutnya adalah 38.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-015",
+    "question_code": "TIU-015",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 7, 9, 11, 13, …",
+    "options": [
+      {
+        "id": "tiu-015-A",
+        "label": "A",
+        "text": "15",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-015-B",
+        "label": "B",
+        "text": "17",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-015-C",
+        "label": "C",
+        "text": "13",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-015-D",
+        "label": "D",
+        "text": "19",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-015-E",
+        "label": "E",
+        "text": "11",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 2; suku berikutnya adalah 15.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-016",
+    "question_code": "TIU-016",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 8, 11, 14, 17, …",
+    "options": [
+      {
+        "id": "tiu-016-A",
+        "label": "A",
+        "text": "20",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-016-B",
+        "label": "B",
+        "text": "22",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-016-C",
+        "label": "C",
+        "text": "18",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-016-D",
+        "label": "D",
+        "text": "24",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-016-E",
+        "label": "E",
+        "text": "16",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 3; suku berikutnya adalah 20.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-017",
+    "question_code": "TIU-017",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 9, 13, 17, 21, …",
+    "options": [
+      {
+        "id": "tiu-017-A",
+        "label": "A",
+        "text": "25",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-017-B",
+        "label": "B",
+        "text": "27",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-017-C",
+        "label": "C",
+        "text": "23",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-017-D",
+        "label": "D",
+        "text": "29",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-017-E",
+        "label": "E",
+        "text": "21",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 4; suku berikutnya adalah 25.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-018",
+    "question_code": "TIU-018",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 10, 15, 20, 25, …",
+    "options": [
+      {
+        "id": "tiu-018-A",
+        "label": "A",
+        "text": "30",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-018-B",
+        "label": "B",
+        "text": "32",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-018-C",
+        "label": "C",
+        "text": "28",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-018-D",
+        "label": "D",
+        "text": "34",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-018-E",
+        "label": "E",
+        "text": "26",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 5; suku berikutnya adalah 30.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-019",
+    "question_code": "TIU-019",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 2, 8, 14, 20, …",
+    "options": [
+      {
+        "id": "tiu-019-A",
+        "label": "A",
+        "text": "26",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-019-B",
+        "label": "B",
+        "text": "28",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-019-C",
+        "label": "C",
+        "text": "24",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-019-D",
+        "label": "D",
+        "text": "30",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-019-E",
+        "label": "E",
+        "text": "22",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 6; suku berikutnya adalah 26.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-020",
+    "question_code": "TIU-020",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 3, 10, 17, 24, …",
+    "options": [
+      {
+        "id": "tiu-020-A",
+        "label": "A",
+        "text": "31",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-020-B",
+        "label": "B",
+        "text": "33",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-020-C",
+        "label": "C",
+        "text": "29",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-020-D",
+        "label": "D",
+        "text": "35",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-020-E",
+        "label": "E",
+        "text": "27",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 7; suku berikutnya adalah 31.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-021",
+    "question_code": "TIU-021",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 4, 12, 20, 28, …",
+    "options": [
+      {
+        "id": "tiu-021-A",
+        "label": "A",
+        "text": "36",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-021-B",
+        "label": "B",
+        "text": "38",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-021-C",
+        "label": "C",
+        "text": "34",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-021-D",
+        "label": "D",
+        "text": "40",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-021-E",
+        "label": "E",
+        "text": "32",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 8; suku berikutnya adalah 36.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-022",
+    "question_code": "TIU-022",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 5, 7, 9, 11, …",
+    "options": [
+      {
+        "id": "tiu-022-A",
+        "label": "A",
+        "text": "13",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-022-B",
+        "label": "B",
+        "text": "15",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-022-C",
+        "label": "C",
+        "text": "11",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-022-D",
+        "label": "D",
+        "text": "17",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-022-E",
+        "label": "E",
+        "text": "9",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 2; suku berikutnya adalah 13.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-023",
+    "question_code": "TIU-023",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 6, 9, 12, 15, …",
+    "options": [
+      {
+        "id": "tiu-023-A",
+        "label": "A",
+        "text": "18",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-023-B",
+        "label": "B",
+        "text": "20",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-023-C",
+        "label": "C",
+        "text": "16",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-023-D",
+        "label": "D",
+        "text": "22",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-023-E",
+        "label": "E",
+        "text": "14",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 3; suku berikutnya adalah 18.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-024",
+    "question_code": "TIU-024",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 7, 11, 15, 19, …",
+    "options": [
+      {
+        "id": "tiu-024-A",
+        "label": "A",
+        "text": "23",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-024-B",
+        "label": "B",
+        "text": "25",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-024-C",
+        "label": "C",
+        "text": "21",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-024-D",
+        "label": "D",
+        "text": "27",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-024-E",
+        "label": "E",
+        "text": "19",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 4; suku berikutnya adalah 23.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-025",
+    "question_code": "TIU-025",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 8, 13, 18, 23, …",
+    "options": [
+      {
+        "id": "tiu-025-A",
+        "label": "A",
+        "text": "28",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-025-B",
+        "label": "B",
+        "text": "30",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-025-C",
+        "label": "C",
+        "text": "26",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-025-D",
+        "label": "D",
+        "text": "32",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-025-E",
+        "label": "E",
+        "text": "24",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 5; suku berikutnya adalah 28.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-026",
+    "question_code": "TIU-026",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 9, 15, 21, 27, …",
+    "options": [
+      {
+        "id": "tiu-026-A",
+        "label": "A",
+        "text": "33",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-026-B",
+        "label": "B",
+        "text": "35",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-026-C",
+        "label": "C",
+        "text": "31",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-026-D",
+        "label": "D",
+        "text": "37",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-026-E",
+        "label": "E",
+        "text": "29",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 6; suku berikutnya adalah 33.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-027",
+    "question_code": "TIU-027",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 10, 17, 24, 31, …",
+    "options": [
+      {
+        "id": "tiu-027-A",
+        "label": "A",
+        "text": "38",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-027-B",
+        "label": "B",
+        "text": "40",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-027-C",
+        "label": "C",
+        "text": "36",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-027-D",
+        "label": "D",
+        "text": "42",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-027-E",
+        "label": "E",
+        "text": "34",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 7; suku berikutnya adalah 38.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-028",
+    "question_code": "TIU-028",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 2, 10, 18, 26, …",
+    "options": [
+      {
+        "id": "tiu-028-A",
+        "label": "A",
+        "text": "34",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-028-B",
+        "label": "B",
+        "text": "36",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-028-C",
+        "label": "C",
+        "text": "32",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-028-D",
+        "label": "D",
+        "text": "38",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-028-E",
+        "label": "E",
+        "text": "30",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 8; suku berikutnya adalah 34.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-029",
+    "question_code": "TIU-029",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 3, 5, 7, 9, …",
+    "options": [
+      {
+        "id": "tiu-029-A",
+        "label": "A",
+        "text": "11",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-029-B",
+        "label": "B",
+        "text": "13",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-029-C",
+        "label": "C",
+        "text": "9",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-029-D",
+        "label": "D",
+        "text": "15",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-029-E",
+        "label": "E",
+        "text": "7",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 2; suku berikutnya adalah 11.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-030",
+    "question_code": "TIU-030",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 4, 7, 10, 13, …",
+    "options": [
+      {
+        "id": "tiu-030-A",
+        "label": "A",
+        "text": "16",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-030-B",
+        "label": "B",
+        "text": "18",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-030-C",
+        "label": "C",
+        "text": "14",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-030-D",
+        "label": "D",
+        "text": "20",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-030-E",
+        "label": "E",
+        "text": "12",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 3; suku berikutnya adalah 16.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-031",
+    "question_code": "TIU-031",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 5, 9, 13, 17, …",
+    "options": [
+      {
+        "id": "tiu-031-A",
+        "label": "A",
+        "text": "21",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-031-B",
+        "label": "B",
+        "text": "23",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-031-C",
+        "label": "C",
+        "text": "19",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-031-D",
+        "label": "D",
+        "text": "25",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-031-E",
+        "label": "E",
+        "text": "17",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 4; suku berikutnya adalah 21.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-032",
+    "question_code": "TIU-032",
+    "category": "TIU",
+    "subcategory": "Penalaran",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 6, 11, 16, 21, …",
+    "options": [
+      {
+        "id": "tiu-032-A",
+        "label": "A",
+        "text": "26",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-032-B",
+        "label": "B",
+        "text": "28",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-032-C",
+        "label": "C",
+        "text": "24",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-032-D",
+        "label": "D",
+        "text": "30",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-032-E",
+        "label": "E",
+        "text": "22",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 5; suku berikutnya adalah 26.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-033",
+    "question_code": "TIU-033",
+    "category": "TIU",
+    "subcategory": "Analogi",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 7, 13, 19, 25, …",
+    "options": [
+      {
+        "id": "tiu-033-A",
+        "label": "A",
+        "text": "31",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-033-B",
+        "label": "B",
+        "text": "33",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-033-C",
+        "label": "C",
+        "text": "29",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-033-D",
+        "label": "D",
+        "text": "35",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-033-E",
+        "label": "E",
+        "text": "27",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 6; suku berikutnya adalah 31.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-034",
+    "question_code": "TIU-034",
+    "category": "TIU",
+    "subcategory": "Deret Angka",
+    "difficulty": "easy",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 8, 15, 22, 29, …",
+    "options": [
+      {
+        "id": "tiu-034-A",
+        "label": "A",
+        "text": "36",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-034-B",
+        "label": "B",
+        "text": "38",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-034-C",
+        "label": "C",
+        "text": "34",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-034-D",
+        "label": "D",
+        "text": "40",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-034-E",
+        "label": "E",
+        "text": "32",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 7; suku berikutnya adalah 36.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tiu-035",
+    "question_code": "TIU-035",
+    "category": "TIU",
+    "subcategory": "Berhitung",
+    "difficulty": "medium",
+    "question_type": "multiple_choice",
+    "question_text": "Tentukan angka berikutnya: 9, 17, 25, 33, …",
+    "options": [
+      {
+        "id": "tiu-035-A",
+        "label": "A",
+        "text": "41",
+        "score_weight": 5,
+        "is_correct": true
+      },
+      {
+        "id": "tiu-035-B",
+        "label": "B",
+        "text": "43",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-035-C",
+        "label": "C",
+        "text": "39",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-035-D",
+        "label": "D",
+        "text": "45",
+        "score_weight": 0,
+        "is_correct": false
+      },
+      {
+        "id": "tiu-035-E",
+        "label": "E",
+        "text": "37",
+        "score_weight": 0,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Pola bertambah 8; suku berikutnya adalah 41.",
+    "reference_source": "Latihan numerik demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-001",
+    "question_code": "TKP-001",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-001-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-001-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-001-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-001-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-001-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-002",
+    "question_code": "TKP-002",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-002-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-002-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-002-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-002-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-002-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-003",
+    "question_code": "TKP-003",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-003-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-003-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-003-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-003-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-003-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-004",
+    "question_code": "TKP-004",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-004-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-004-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-004-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-004-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-004-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-005",
+    "question_code": "TKP-005",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-005-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-005-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-005-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-005-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-005-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-006",
+    "question_code": "TKP-006",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-006-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-006-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-006-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-006-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-006-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-007",
+    "question_code": "TKP-007",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-007-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-007-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-007-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-007-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-007-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-008",
+    "question_code": "TKP-008",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-008-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-008-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-008-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-008-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-008-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-009",
+    "question_code": "TKP-009",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-009-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-009-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-009-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-009-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-009-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-010",
+    "question_code": "TKP-010",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-010-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-010-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-010-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-010-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-010-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-011",
+    "question_code": "TKP-011",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-011-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-011-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-011-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-011-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-011-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-012",
+    "question_code": "TKP-012",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-012-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-012-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-012-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-012-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-012-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-013",
+    "question_code": "TKP-013",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-013-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-013-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-013-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-013-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-013-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-014",
+    "question_code": "TKP-014",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-014-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-014-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-014-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-014-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-014-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-015",
+    "question_code": "TKP-015",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-015-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-015-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-015-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-015-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-015-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-016",
+    "question_code": "TKP-016",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-016-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-016-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-016-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-016-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-016-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-017",
+    "question_code": "TKP-017",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-017-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-017-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-017-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-017-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-017-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-018",
+    "question_code": "TKP-018",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-018-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-018-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-018-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-018-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-018-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-019",
+    "question_code": "TKP-019",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-019-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-019-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-019-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-019-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-019-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-020",
+    "question_code": "TKP-020",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-020-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-020-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-020-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-020-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-020-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-021",
+    "question_code": "TKP-021",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-021-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-021-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-021-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-021-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-021-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-022",
+    "question_code": "TKP-022",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-022-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-022-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-022-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-022-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-022-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-023",
+    "question_code": "TKP-023",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-023-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-023-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-023-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-023-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-023-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-024",
+    "question_code": "TKP-024",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-024-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-024-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-024-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-024-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-024-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-025",
+    "question_code": "TKP-025",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-025-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-025-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-025-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-025-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-025-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-026",
+    "question_code": "TKP-026",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-026-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-026-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-026-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-026-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-026-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-027",
+    "question_code": "TKP-027",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-027-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-027-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-027-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-027-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-027-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-028",
+    "question_code": "TKP-028",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-028-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-028-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-028-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-028-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-028-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-029",
+    "question_code": "TKP-029",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-029-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-029-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-029-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-029-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-029-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-030",
+    "question_code": "TKP-030",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-030-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-030-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-030-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-030-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-030-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-031",
+    "question_code": "TKP-031",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-031-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-031-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-031-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-031-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-031-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-032",
+    "question_code": "TKP-032",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-032-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-032-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-032-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-032-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-032-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-033",
+    "question_code": "TKP-033",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-033-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-033-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-033-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-033-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-033-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-034",
+    "question_code": "TKP-034",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-034-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-034-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-034-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-034-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-034-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-035",
+    "question_code": "TKP-035",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-035-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-035-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-035-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-035-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-035-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-036",
+    "question_code": "TKP-036",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-036-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-036-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-036-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-036-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-036-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-037",
+    "question_code": "TKP-037",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-037-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-037-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-037-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-037-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-037-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-038",
+    "question_code": "TKP-038",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-038-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-038-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-038-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-038-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-038-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-039",
+    "question_code": "TKP-039",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-039-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-039-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-039-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-039-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-039-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-040",
+    "question_code": "TKP-040",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-040-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-040-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-040-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-040-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-040-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-041",
+    "question_code": "TKP-041",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.",
+    "options": [
+      {
+        "id": "tkp-041-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-041-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-041-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-041-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-041-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-042",
+    "question_code": "TKP-042",
+    "category": "TKP",
+    "subcategory": "Profesionalisme",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.",
+    "options": [
+      {
+        "id": "tkp-042-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-042-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-042-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-042-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-042-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-043",
+    "question_code": "TKP-043",
+    "category": "TKP",
+    "subcategory": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.",
+    "options": [
+      {
+        "id": "tkp-043-A",
+        "label": "A",
+        "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-043-B",
+        "label": "B",
+        "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-043-C",
+        "label": "C",
+        "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-043-D",
+        "label": "D",
+        "text": "Menolak tanpa penjelasan agar antrean cepat",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-043-E",
+        "label": "E",
+        "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-044",
+    "question_code": "TKP-044",
+    "category": "TKP",
+    "subcategory": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.",
+    "options": [
+      {
+        "id": "tkp-044-A",
+        "label": "A",
+        "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-044-B",
+        "label": "B",
+        "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-044-C",
+        "label": "C",
+        "text": "Meminta atasan menetapkan prioritas",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-044-D",
+        "label": "D",
+        "text": "Memilih cara sendiri tanpa memberi kabar",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-044-E",
+        "label": "E",
+        "text": "Menunda seluruh pekerjaan",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  },
+  {
+    "id": "tkp-045",
+    "question_code": "TKP-045",
+    "category": "TKP",
+    "subcategory": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_type": "situational_judgment",
+    "question_text": "Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.",
+    "options": [
+      {
+        "id": "tkp-045-A",
+        "label": "A",
+        "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+        "score_weight": 5,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-045-B",
+        "label": "B",
+        "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+        "score_weight": 4,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-045-C",
+        "label": "C",
+        "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+        "score_weight": 3,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-045-D",
+        "label": "D",
+        "text": "Meneruskan agar orang lain menilai",
+        "score_weight": 2,
+        "is_correct": false
+      },
+      {
+        "id": "tkp-045-E",
+        "label": "E",
+        "text": "Membalas dengan informasi yang belum dicek",
+        "score_weight": 1,
+        "is_correct": false
+      }
+    ],
+    "explanation": "Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.",
+    "reference_source": "Latihan situasional demonstrasi.",
+    "status": "published"
+  }
+]

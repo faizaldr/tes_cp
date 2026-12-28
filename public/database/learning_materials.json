@@ -1,0 +1,53 @@
+[
+  {
+    "id": "material-pancasila",
+    "learning_category_id": "learn-cat-civic",
+    "learning_topic_id": "topic-pancasila",
+    "legal_reference_id": "reference-demo",
+    "material_code": "SL-PANCASILA",
+    "slug": "nilai-pancasila",
+    "title": "Mengenali nilai Pancasila dalam layanan",
+    "difficulty": "easy",
+    "simple_explanation": "Gunakan nilai kemanusiaan, musyawarah, persatuan, dan keadilan sebagai lensa saat menilai situasi.",
+    "exam_relevance": "Latihan memahami nilai kebangsaan.",
+    "quick_review": "Persatuan • musyawarah • keadilan • kemanusiaan",
+    "status": "published",
+    "is_often_confused": false,
+    "is_hard_to_memorize": false,
+    "version": 1
+  },
+  {
+    "id": "material-integrity",
+    "learning_category_id": "learn-cat-values",
+    "learning_topic_id": "topic-service",
+    "legal_reference_id": "reference-demo",
+    "material_code": "SL-INTEGRITY",
+    "slug": "integritas-asn",
+    "title": "Integritas dalam pekerjaan ASN",
+    "difficulty": "medium",
+    "simple_explanation": "Konsisten antara nilai, ucapan, dan tindakan; jujur atas kesalahan serta menjaga amanah.",
+    "exam_relevance": "Latihan pengambilan keputusan dan etika kerja.",
+    "quick_review": "Jujur • bertanggung jawab • konsisten",
+    "status": "published",
+    "is_often_confused": true,
+    "is_hard_to_memorize": false,
+    "version": 1
+  },
+  {
+    "id": "material-service",
+    "learning_category_id": "learn-cat-values",
+    "learning_topic_id": "topic-service",
+    "legal_reference_id": "reference-demo",
+    "material_code": "SL-SERVICE",
+    "slug": "pelayanan-publik",
+    "title": "Layanan publik yang inklusif",
+    "difficulty": "easy",
+    "simple_explanation": "Dengarkan kebutuhan, jelaskan prosedur, jaga kesetaraan akses, dan tindak lanjuti dengan jelas.",
+    "exam_relevance": "Latihan menilai kualitas layanan.",
+    "quick_review": "Dengar • jelaskan • bantu • tindak lanjuti",
+    "status": "published",
+    "is_often_confused": false,
+    "is_hard_to_memorize": false,
+    "version": 1
+  }
+]

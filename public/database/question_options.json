@@ -1,0 +1,4402 @@
+[
+  {
+    "id": "twk-001-A",
+    "question_id": "twk-001",
+    "label": "A",
+    "text": "Persatuan dalam keberagaman",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-001-B",
+    "question_id": "twk-001",
+    "label": "B",
+    "text": "Kepentingan pribadi",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-001-C",
+    "question_id": "twk-001",
+    "label": "C",
+    "text": "Pemaksaan pendapat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-001-D",
+    "question_id": "twk-001",
+    "label": "D",
+    "text": "Pengutamaan kelompok sendiri",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-001-E",
+    "question_id": "twk-001",
+    "label": "E",
+    "text": "Penghindaran musyawarah",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-002-A",
+    "question_id": "twk-002",
+    "label": "A",
+    "text": "Persamaan kedudukan warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-002-B",
+    "question_id": "twk-002",
+    "label": "B",
+    "text": "Pembatasan hak tanpa dasar",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-002-C",
+    "question_id": "twk-002",
+    "label": "C",
+    "text": "Diskriminasi administratif",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-002-D",
+    "question_id": "twk-002",
+    "label": "D",
+    "text": "Pelayanan berdasarkan kedekatan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-002-E",
+    "question_id": "twk-002",
+    "label": "E",
+    "text": "Pengabaian kewajiban negara",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-003-A",
+    "question_id": "twk-003",
+    "label": "A",
+    "text": "Mengakui dan segera memperbaiki kesalahan",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-003-B",
+    "question_id": "twk-003",
+    "label": "B",
+    "text": "Menyembunyikan laporan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-003-C",
+    "question_id": "twk-003",
+    "label": "C",
+    "text": "Menyalahkan rekan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-003-D",
+    "question_id": "twk-003",
+    "label": "D",
+    "text": "Menghapus bukti",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-003-E",
+    "question_id": "twk-003",
+    "label": "E",
+    "text": "Menunggu sampai diketahui orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-004-A",
+    "question_id": "twk-004",
+    "label": "A",
+    "text": "Memberikan layanan setara kepada seluruh warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-004-B",
+    "question_id": "twk-004",
+    "label": "B",
+    "text": "Mendahulukan warga dari daerah asalnya",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-004-C",
+    "question_id": "twk-004",
+    "label": "C",
+    "text": "Menolak warga dari daerah lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-004-D",
+    "question_id": "twk-004",
+    "label": "D",
+    "text": "Mengutamakan kepentingan kelompok",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-004-E",
+    "question_id": "twk-004",
+    "label": "E",
+    "text": "Mengabaikan standar layanan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-005-A",
+    "question_id": "twk-005",
+    "label": "A",
+    "text": "Kontribusi bela negara sesuai peran warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-005-B",
+    "question_id": "twk-005",
+    "label": "B",
+    "text": "Pengambilalihan tugas pengadilan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-005-C",
+    "question_id": "twk-005",
+    "label": "C",
+    "text": "Pembatasan hak orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-005-D",
+    "question_id": "twk-005",
+    "label": "D",
+    "text": "Pemisahan diri dari masyarakat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-005-E",
+    "question_id": "twk-005",
+    "label": "E",
+    "text": "Pengabaian tanggung jawab sosial",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-006-A",
+    "question_id": "twk-006",
+    "label": "A",
+    "text": "Persatuan dalam keberagaman",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-006-B",
+    "question_id": "twk-006",
+    "label": "B",
+    "text": "Kepentingan pribadi",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-006-C",
+    "question_id": "twk-006",
+    "label": "C",
+    "text": "Pemaksaan pendapat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-006-D",
+    "question_id": "twk-006",
+    "label": "D",
+    "text": "Pengutamaan kelompok sendiri",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-006-E",
+    "question_id": "twk-006",
+    "label": "E",
+    "text": "Penghindaran musyawarah",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-007-A",
+    "question_id": "twk-007",
+    "label": "A",
+    "text": "Persamaan kedudukan warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-007-B",
+    "question_id": "twk-007",
+    "label": "B",
+    "text": "Pembatasan hak tanpa dasar",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-007-C",
+    "question_id": "twk-007",
+    "label": "C",
+    "text": "Diskriminasi administratif",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-007-D",
+    "question_id": "twk-007",
+    "label": "D",
+    "text": "Pelayanan berdasarkan kedekatan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-007-E",
+    "question_id": "twk-007",
+    "label": "E",
+    "text": "Pengabaian kewajiban negara",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-008-A",
+    "question_id": "twk-008",
+    "label": "A",
+    "text": "Mengakui dan segera memperbaiki kesalahan",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-008-B",
+    "question_id": "twk-008",
+    "label": "B",
+    "text": "Menyembunyikan laporan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-008-C",
+    "question_id": "twk-008",
+    "label": "C",
+    "text": "Menyalahkan rekan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-008-D",
+    "question_id": "twk-008",
+    "label": "D",
+    "text": "Menghapus bukti",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-008-E",
+    "question_id": "twk-008",
+    "label": "E",
+    "text": "Menunggu sampai diketahui orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-009-A",
+    "question_id": "twk-009",
+    "label": "A",
+    "text": "Memberikan layanan setara kepada seluruh warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-009-B",
+    "question_id": "twk-009",
+    "label": "B",
+    "text": "Mendahulukan warga dari daerah asalnya",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-009-C",
+    "question_id": "twk-009",
+    "label": "C",
+    "text": "Menolak warga dari daerah lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-009-D",
+    "question_id": "twk-009",
+    "label": "D",
+    "text": "Mengutamakan kepentingan kelompok",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-009-E",
+    "question_id": "twk-009",
+    "label": "E",
+    "text": "Mengabaikan standar layanan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-010-A",
+    "question_id": "twk-010",
+    "label": "A",
+    "text": "Kontribusi bela negara sesuai peran warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-010-B",
+    "question_id": "twk-010",
+    "label": "B",
+    "text": "Pengambilalihan tugas pengadilan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-010-C",
+    "question_id": "twk-010",
+    "label": "C",
+    "text": "Pembatasan hak orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-010-D",
+    "question_id": "twk-010",
+    "label": "D",
+    "text": "Pemisahan diri dari masyarakat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-010-E",
+    "question_id": "twk-010",
+    "label": "E",
+    "text": "Pengabaian tanggung jawab sosial",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-011-A",
+    "question_id": "twk-011",
+    "label": "A",
+    "text": "Persatuan dalam keberagaman",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-011-B",
+    "question_id": "twk-011",
+    "label": "B",
+    "text": "Kepentingan pribadi",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-011-C",
+    "question_id": "twk-011",
+    "label": "C",
+    "text": "Pemaksaan pendapat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-011-D",
+    "question_id": "twk-011",
+    "label": "D",
+    "text": "Pengutamaan kelompok sendiri",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-011-E",
+    "question_id": "twk-011",
+    "label": "E",
+    "text": "Penghindaran musyawarah",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-012-A",
+    "question_id": "twk-012",
+    "label": "A",
+    "text": "Persamaan kedudukan warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-012-B",
+    "question_id": "twk-012",
+    "label": "B",
+    "text": "Pembatasan hak tanpa dasar",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-012-C",
+    "question_id": "twk-012",
+    "label": "C",
+    "text": "Diskriminasi administratif",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-012-D",
+    "question_id": "twk-012",
+    "label": "D",
+    "text": "Pelayanan berdasarkan kedekatan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-012-E",
+    "question_id": "twk-012",
+    "label": "E",
+    "text": "Pengabaian kewajiban negara",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-013-A",
+    "question_id": "twk-013",
+    "label": "A",
+    "text": "Mengakui dan segera memperbaiki kesalahan",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-013-B",
+    "question_id": "twk-013",
+    "label": "B",
+    "text": "Menyembunyikan laporan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-013-C",
+    "question_id": "twk-013",
+    "label": "C",
+    "text": "Menyalahkan rekan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-013-D",
+    "question_id": "twk-013",
+    "label": "D",
+    "text": "Menghapus bukti",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-013-E",
+    "question_id": "twk-013",
+    "label": "E",
+    "text": "Menunggu sampai diketahui orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-014-A",
+    "question_id": "twk-014",
+    "label": "A",
+    "text": "Memberikan layanan setara kepada seluruh warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-014-B",
+    "question_id": "twk-014",
+    "label": "B",
+    "text": "Mendahulukan warga dari daerah asalnya",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-014-C",
+    "question_id": "twk-014",
+    "label": "C",
+    "text": "Menolak warga dari daerah lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-014-D",
+    "question_id": "twk-014",
+    "label": "D",
+    "text": "Mengutamakan kepentingan kelompok",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-014-E",
+    "question_id": "twk-014",
+    "label": "E",
+    "text": "Mengabaikan standar layanan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-015-A",
+    "question_id": "twk-015",
+    "label": "A",
+    "text": "Kontribusi bela negara sesuai peran warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-015-B",
+    "question_id": "twk-015",
+    "label": "B",
+    "text": "Pengambilalihan tugas pengadilan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-015-C",
+    "question_id": "twk-015",
+    "label": "C",
+    "text": "Pembatasan hak orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-015-D",
+    "question_id": "twk-015",
+    "label": "D",
+    "text": "Pemisahan diri dari masyarakat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-015-E",
+    "question_id": "twk-015",
+    "label": "E",
+    "text": "Pengabaian tanggung jawab sosial",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-016-A",
+    "question_id": "twk-016",
+    "label": "A",
+    "text": "Persatuan dalam keberagaman",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-016-B",
+    "question_id": "twk-016",
+    "label": "B",
+    "text": "Kepentingan pribadi",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-016-C",
+    "question_id": "twk-016",
+    "label": "C",
+    "text": "Pemaksaan pendapat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-016-D",
+    "question_id": "twk-016",
+    "label": "D",
+    "text": "Pengutamaan kelompok sendiri",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-016-E",
+    "question_id": "twk-016",
+    "label": "E",
+    "text": "Penghindaran musyawarah",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-017-A",
+    "question_id": "twk-017",
+    "label": "A",
+    "text": "Persamaan kedudukan warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-017-B",
+    "question_id": "twk-017",
+    "label": "B",
+    "text": "Pembatasan hak tanpa dasar",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-017-C",
+    "question_id": "twk-017",
+    "label": "C",
+    "text": "Diskriminasi administratif",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-017-D",
+    "question_id": "twk-017",
+    "label": "D",
+    "text": "Pelayanan berdasarkan kedekatan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-017-E",
+    "question_id": "twk-017",
+    "label": "E",
+    "text": "Pengabaian kewajiban negara",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-018-A",
+    "question_id": "twk-018",
+    "label": "A",
+    "text": "Mengakui dan segera memperbaiki kesalahan",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-018-B",
+    "question_id": "twk-018",
+    "label": "B",
+    "text": "Menyembunyikan laporan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-018-C",
+    "question_id": "twk-018",
+    "label": "C",
+    "text": "Menyalahkan rekan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-018-D",
+    "question_id": "twk-018",
+    "label": "D",
+    "text": "Menghapus bukti",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-018-E",
+    "question_id": "twk-018",
+    "label": "E",
+    "text": "Menunggu sampai diketahui orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-019-A",
+    "question_id": "twk-019",
+    "label": "A",
+    "text": "Memberikan layanan setara kepada seluruh warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-019-B",
+    "question_id": "twk-019",
+    "label": "B",
+    "text": "Mendahulukan warga dari daerah asalnya",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-019-C",
+    "question_id": "twk-019",
+    "label": "C",
+    "text": "Menolak warga dari daerah lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-019-D",
+    "question_id": "twk-019",
+    "label": "D",
+    "text": "Mengutamakan kepentingan kelompok",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-019-E",
+    "question_id": "twk-019",
+    "label": "E",
+    "text": "Mengabaikan standar layanan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-020-A",
+    "question_id": "twk-020",
+    "label": "A",
+    "text": "Kontribusi bela negara sesuai peran warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-020-B",
+    "question_id": "twk-020",
+    "label": "B",
+    "text": "Pengambilalihan tugas pengadilan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-020-C",
+    "question_id": "twk-020",
+    "label": "C",
+    "text": "Pembatasan hak orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-020-D",
+    "question_id": "twk-020",
+    "label": "D",
+    "text": "Pemisahan diri dari masyarakat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-020-E",
+    "question_id": "twk-020",
+    "label": "E",
+    "text": "Pengabaian tanggung jawab sosial",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-021-A",
+    "question_id": "twk-021",
+    "label": "A",
+    "text": "Persatuan dalam keberagaman",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-021-B",
+    "question_id": "twk-021",
+    "label": "B",
+    "text": "Kepentingan pribadi",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-021-C",
+    "question_id": "twk-021",
+    "label": "C",
+    "text": "Pemaksaan pendapat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-021-D",
+    "question_id": "twk-021",
+    "label": "D",
+    "text": "Pengutamaan kelompok sendiri",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-021-E",
+    "question_id": "twk-021",
+    "label": "E",
+    "text": "Penghindaran musyawarah",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-022-A",
+    "question_id": "twk-022",
+    "label": "A",
+    "text": "Persamaan kedudukan warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-022-B",
+    "question_id": "twk-022",
+    "label": "B",
+    "text": "Pembatasan hak tanpa dasar",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-022-C",
+    "question_id": "twk-022",
+    "label": "C",
+    "text": "Diskriminasi administratif",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-022-D",
+    "question_id": "twk-022",
+    "label": "D",
+    "text": "Pelayanan berdasarkan kedekatan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-022-E",
+    "question_id": "twk-022",
+    "label": "E",
+    "text": "Pengabaian kewajiban negara",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-023-A",
+    "question_id": "twk-023",
+    "label": "A",
+    "text": "Mengakui dan segera memperbaiki kesalahan",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-023-B",
+    "question_id": "twk-023",
+    "label": "B",
+    "text": "Menyembunyikan laporan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-023-C",
+    "question_id": "twk-023",
+    "label": "C",
+    "text": "Menyalahkan rekan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-023-D",
+    "question_id": "twk-023",
+    "label": "D",
+    "text": "Menghapus bukti",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-023-E",
+    "question_id": "twk-023",
+    "label": "E",
+    "text": "Menunggu sampai diketahui orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-024-A",
+    "question_id": "twk-024",
+    "label": "A",
+    "text": "Memberikan layanan setara kepada seluruh warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-024-B",
+    "question_id": "twk-024",
+    "label": "B",
+    "text": "Mendahulukan warga dari daerah asalnya",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-024-C",
+    "question_id": "twk-024",
+    "label": "C",
+    "text": "Menolak warga dari daerah lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-024-D",
+    "question_id": "twk-024",
+    "label": "D",
+    "text": "Mengutamakan kepentingan kelompok",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-024-E",
+    "question_id": "twk-024",
+    "label": "E",
+    "text": "Mengabaikan standar layanan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-025-A",
+    "question_id": "twk-025",
+    "label": "A",
+    "text": "Kontribusi bela negara sesuai peran warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-025-B",
+    "question_id": "twk-025",
+    "label": "B",
+    "text": "Pengambilalihan tugas pengadilan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-025-C",
+    "question_id": "twk-025",
+    "label": "C",
+    "text": "Pembatasan hak orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-025-D",
+    "question_id": "twk-025",
+    "label": "D",
+    "text": "Pemisahan diri dari masyarakat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-025-E",
+    "question_id": "twk-025",
+    "label": "E",
+    "text": "Pengabaian tanggung jawab sosial",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-026-A",
+    "question_id": "twk-026",
+    "label": "A",
+    "text": "Persatuan dalam keberagaman",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-026-B",
+    "question_id": "twk-026",
+    "label": "B",
+    "text": "Kepentingan pribadi",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-026-C",
+    "question_id": "twk-026",
+    "label": "C",
+    "text": "Pemaksaan pendapat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-026-D",
+    "question_id": "twk-026",
+    "label": "D",
+    "text": "Pengutamaan kelompok sendiri",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-026-E",
+    "question_id": "twk-026",
+    "label": "E",
+    "text": "Penghindaran musyawarah",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-027-A",
+    "question_id": "twk-027",
+    "label": "A",
+    "text": "Persamaan kedudukan warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-027-B",
+    "question_id": "twk-027",
+    "label": "B",
+    "text": "Pembatasan hak tanpa dasar",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-027-C",
+    "question_id": "twk-027",
+    "label": "C",
+    "text": "Diskriminasi administratif",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-027-D",
+    "question_id": "twk-027",
+    "label": "D",
+    "text": "Pelayanan berdasarkan kedekatan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-027-E",
+    "question_id": "twk-027",
+    "label": "E",
+    "text": "Pengabaian kewajiban negara",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-028-A",
+    "question_id": "twk-028",
+    "label": "A",
+    "text": "Mengakui dan segera memperbaiki kesalahan",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-028-B",
+    "question_id": "twk-028",
+    "label": "B",
+    "text": "Menyembunyikan laporan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-028-C",
+    "question_id": "twk-028",
+    "label": "C",
+    "text": "Menyalahkan rekan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-028-D",
+    "question_id": "twk-028",
+    "label": "D",
+    "text": "Menghapus bukti",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-028-E",
+    "question_id": "twk-028",
+    "label": "E",
+    "text": "Menunggu sampai diketahui orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-029-A",
+    "question_id": "twk-029",
+    "label": "A",
+    "text": "Memberikan layanan setara kepada seluruh warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-029-B",
+    "question_id": "twk-029",
+    "label": "B",
+    "text": "Mendahulukan warga dari daerah asalnya",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-029-C",
+    "question_id": "twk-029",
+    "label": "C",
+    "text": "Menolak warga dari daerah lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-029-D",
+    "question_id": "twk-029",
+    "label": "D",
+    "text": "Mengutamakan kepentingan kelompok",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-029-E",
+    "question_id": "twk-029",
+    "label": "E",
+    "text": "Mengabaikan standar layanan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-030-A",
+    "question_id": "twk-030",
+    "label": "A",
+    "text": "Kontribusi bela negara sesuai peran warga",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "twk-030-B",
+    "question_id": "twk-030",
+    "label": "B",
+    "text": "Pengambilalihan tugas pengadilan",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-030-C",
+    "question_id": "twk-030",
+    "label": "C",
+    "text": "Pembatasan hak orang lain",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-030-D",
+    "question_id": "twk-030",
+    "label": "D",
+    "text": "Pemisahan diri dari masyarakat",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "twk-030-E",
+    "question_id": "twk-030",
+    "label": "E",
+    "text": "Pengabaian tanggung jawab sosial",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-001-A",
+    "question_id": "tiu-001",
+    "label": "A",
+    "text": "10",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-001-B",
+    "question_id": "tiu-001",
+    "label": "B",
+    "text": "12",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-001-C",
+    "question_id": "tiu-001",
+    "label": "C",
+    "text": "8",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-001-D",
+    "question_id": "tiu-001",
+    "label": "D",
+    "text": "14",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-001-E",
+    "question_id": "tiu-001",
+    "label": "E",
+    "text": "6",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-002-A",
+    "question_id": "tiu-002",
+    "label": "A",
+    "text": "15",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-002-B",
+    "question_id": "tiu-002",
+    "label": "B",
+    "text": "17",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-002-C",
+    "question_id": "tiu-002",
+    "label": "C",
+    "text": "13",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-002-D",
+    "question_id": "tiu-002",
+    "label": "D",
+    "text": "19",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-002-E",
+    "question_id": "tiu-002",
+    "label": "E",
+    "text": "11",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-003-A",
+    "question_id": "tiu-003",
+    "label": "A",
+    "text": "20",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-003-B",
+    "question_id": "tiu-003",
+    "label": "B",
+    "text": "22",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-003-C",
+    "question_id": "tiu-003",
+    "label": "C",
+    "text": "18",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-003-D",
+    "question_id": "tiu-003",
+    "label": "D",
+    "text": "24",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-003-E",
+    "question_id": "tiu-003",
+    "label": "E",
+    "text": "16",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-004-A",
+    "question_id": "tiu-004",
+    "label": "A",
+    "text": "25",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-004-B",
+    "question_id": "tiu-004",
+    "label": "B",
+    "text": "27",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-004-C",
+    "question_id": "tiu-004",
+    "label": "C",
+    "text": "23",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-004-D",
+    "question_id": "tiu-004",
+    "label": "D",
+    "text": "29",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-004-E",
+    "question_id": "tiu-004",
+    "label": "E",
+    "text": "21",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-005-A",
+    "question_id": "tiu-005",
+    "label": "A",
+    "text": "30",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-005-B",
+    "question_id": "tiu-005",
+    "label": "B",
+    "text": "32",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-005-C",
+    "question_id": "tiu-005",
+    "label": "C",
+    "text": "28",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-005-D",
+    "question_id": "tiu-005",
+    "label": "D",
+    "text": "34",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-005-E",
+    "question_id": "tiu-005",
+    "label": "E",
+    "text": "26",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-006-A",
+    "question_id": "tiu-006",
+    "label": "A",
+    "text": "35",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-006-B",
+    "question_id": "tiu-006",
+    "label": "B",
+    "text": "37",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-006-C",
+    "question_id": "tiu-006",
+    "label": "C",
+    "text": "33",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-006-D",
+    "question_id": "tiu-006",
+    "label": "D",
+    "text": "39",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-006-E",
+    "question_id": "tiu-006",
+    "label": "E",
+    "text": "31",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-007-A",
+    "question_id": "tiu-007",
+    "label": "A",
+    "text": "40",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-007-B",
+    "question_id": "tiu-007",
+    "label": "B",
+    "text": "42",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-007-C",
+    "question_id": "tiu-007",
+    "label": "C",
+    "text": "38",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-007-D",
+    "question_id": "tiu-007",
+    "label": "D",
+    "text": "44",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-007-E",
+    "question_id": "tiu-007",
+    "label": "E",
+    "text": "36",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-008-A",
+    "question_id": "tiu-008",
+    "label": "A",
+    "text": "17",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-008-B",
+    "question_id": "tiu-008",
+    "label": "B",
+    "text": "19",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-008-C",
+    "question_id": "tiu-008",
+    "label": "C",
+    "text": "15",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-008-D",
+    "question_id": "tiu-008",
+    "label": "D",
+    "text": "21",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-008-E",
+    "question_id": "tiu-008",
+    "label": "E",
+    "text": "13",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-009-A",
+    "question_id": "tiu-009",
+    "label": "A",
+    "text": "22",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-009-B",
+    "question_id": "tiu-009",
+    "label": "B",
+    "text": "24",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-009-C",
+    "question_id": "tiu-009",
+    "label": "C",
+    "text": "20",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-009-D",
+    "question_id": "tiu-009",
+    "label": "D",
+    "text": "26",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-009-E",
+    "question_id": "tiu-009",
+    "label": "E",
+    "text": "18",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-010-A",
+    "question_id": "tiu-010",
+    "label": "A",
+    "text": "18",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-010-B",
+    "question_id": "tiu-010",
+    "label": "B",
+    "text": "20",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-010-C",
+    "question_id": "tiu-010",
+    "label": "C",
+    "text": "16",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-010-D",
+    "question_id": "tiu-010",
+    "label": "D",
+    "text": "22",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-010-E",
+    "question_id": "tiu-010",
+    "label": "E",
+    "text": "14",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-011-A",
+    "question_id": "tiu-011",
+    "label": "A",
+    "text": "23",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-011-B",
+    "question_id": "tiu-011",
+    "label": "B",
+    "text": "25",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-011-C",
+    "question_id": "tiu-011",
+    "label": "C",
+    "text": "21",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-011-D",
+    "question_id": "tiu-011",
+    "label": "D",
+    "text": "27",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-011-E",
+    "question_id": "tiu-011",
+    "label": "E",
+    "text": "19",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-012-A",
+    "question_id": "tiu-012",
+    "label": "A",
+    "text": "28",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-012-B",
+    "question_id": "tiu-012",
+    "label": "B",
+    "text": "30",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-012-C",
+    "question_id": "tiu-012",
+    "label": "C",
+    "text": "26",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-012-D",
+    "question_id": "tiu-012",
+    "label": "D",
+    "text": "32",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-012-E",
+    "question_id": "tiu-012",
+    "label": "E",
+    "text": "24",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-013-A",
+    "question_id": "tiu-013",
+    "label": "A",
+    "text": "33",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-013-B",
+    "question_id": "tiu-013",
+    "label": "B",
+    "text": "35",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-013-C",
+    "question_id": "tiu-013",
+    "label": "C",
+    "text": "31",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-013-D",
+    "question_id": "tiu-013",
+    "label": "D",
+    "text": "37",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-013-E",
+    "question_id": "tiu-013",
+    "label": "E",
+    "text": "29",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-014-A",
+    "question_id": "tiu-014",
+    "label": "A",
+    "text": "38",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-014-B",
+    "question_id": "tiu-014",
+    "label": "B",
+    "text": "40",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-014-C",
+    "question_id": "tiu-014",
+    "label": "C",
+    "text": "36",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-014-D",
+    "question_id": "tiu-014",
+    "label": "D",
+    "text": "42",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-014-E",
+    "question_id": "tiu-014",
+    "label": "E",
+    "text": "34",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-015-A",
+    "question_id": "tiu-015",
+    "label": "A",
+    "text": "15",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-015-B",
+    "question_id": "tiu-015",
+    "label": "B",
+    "text": "17",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-015-C",
+    "question_id": "tiu-015",
+    "label": "C",
+    "text": "13",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-015-D",
+    "question_id": "tiu-015",
+    "label": "D",
+    "text": "19",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-015-E",
+    "question_id": "tiu-015",
+    "label": "E",
+    "text": "11",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-016-A",
+    "question_id": "tiu-016",
+    "label": "A",
+    "text": "20",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-016-B",
+    "question_id": "tiu-016",
+    "label": "B",
+    "text": "22",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-016-C",
+    "question_id": "tiu-016",
+    "label": "C",
+    "text": "18",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-016-D",
+    "question_id": "tiu-016",
+    "label": "D",
+    "text": "24",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-016-E",
+    "question_id": "tiu-016",
+    "label": "E",
+    "text": "16",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-017-A",
+    "question_id": "tiu-017",
+    "label": "A",
+    "text": "25",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-017-B",
+    "question_id": "tiu-017",
+    "label": "B",
+    "text": "27",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-017-C",
+    "question_id": "tiu-017",
+    "label": "C",
+    "text": "23",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-017-D",
+    "question_id": "tiu-017",
+    "label": "D",
+    "text": "29",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-017-E",
+    "question_id": "tiu-017",
+    "label": "E",
+    "text": "21",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-018-A",
+    "question_id": "tiu-018",
+    "label": "A",
+    "text": "30",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-018-B",
+    "question_id": "tiu-018",
+    "label": "B",
+    "text": "32",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-018-C",
+    "question_id": "tiu-018",
+    "label": "C",
+    "text": "28",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-018-D",
+    "question_id": "tiu-018",
+    "label": "D",
+    "text": "34",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-018-E",
+    "question_id": "tiu-018",
+    "label": "E",
+    "text": "26",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-019-A",
+    "question_id": "tiu-019",
+    "label": "A",
+    "text": "26",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-019-B",
+    "question_id": "tiu-019",
+    "label": "B",
+    "text": "28",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-019-C",
+    "question_id": "tiu-019",
+    "label": "C",
+    "text": "24",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-019-D",
+    "question_id": "tiu-019",
+    "label": "D",
+    "text": "30",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-019-E",
+    "question_id": "tiu-019",
+    "label": "E",
+    "text": "22",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-020-A",
+    "question_id": "tiu-020",
+    "label": "A",
+    "text": "31",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-020-B",
+    "question_id": "tiu-020",
+    "label": "B",
+    "text": "33",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-020-C",
+    "question_id": "tiu-020",
+    "label": "C",
+    "text": "29",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-020-D",
+    "question_id": "tiu-020",
+    "label": "D",
+    "text": "35",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-020-E",
+    "question_id": "tiu-020",
+    "label": "E",
+    "text": "27",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-021-A",
+    "question_id": "tiu-021",
+    "label": "A",
+    "text": "36",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-021-B",
+    "question_id": "tiu-021",
+    "label": "B",
+    "text": "38",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-021-C",
+    "question_id": "tiu-021",
+    "label": "C",
+    "text": "34",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-021-D",
+    "question_id": "tiu-021",
+    "label": "D",
+    "text": "40",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-021-E",
+    "question_id": "tiu-021",
+    "label": "E",
+    "text": "32",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-022-A",
+    "question_id": "tiu-022",
+    "label": "A",
+    "text": "13",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-022-B",
+    "question_id": "tiu-022",
+    "label": "B",
+    "text": "15",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-022-C",
+    "question_id": "tiu-022",
+    "label": "C",
+    "text": "11",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-022-D",
+    "question_id": "tiu-022",
+    "label": "D",
+    "text": "17",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-022-E",
+    "question_id": "tiu-022",
+    "label": "E",
+    "text": "9",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-023-A",
+    "question_id": "tiu-023",
+    "label": "A",
+    "text": "18",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-023-B",
+    "question_id": "tiu-023",
+    "label": "B",
+    "text": "20",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-023-C",
+    "question_id": "tiu-023",
+    "label": "C",
+    "text": "16",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-023-D",
+    "question_id": "tiu-023",
+    "label": "D",
+    "text": "22",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-023-E",
+    "question_id": "tiu-023",
+    "label": "E",
+    "text": "14",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-024-A",
+    "question_id": "tiu-024",
+    "label": "A",
+    "text": "23",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-024-B",
+    "question_id": "tiu-024",
+    "label": "B",
+    "text": "25",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-024-C",
+    "question_id": "tiu-024",
+    "label": "C",
+    "text": "21",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-024-D",
+    "question_id": "tiu-024",
+    "label": "D",
+    "text": "27",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-024-E",
+    "question_id": "tiu-024",
+    "label": "E",
+    "text": "19",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-025-A",
+    "question_id": "tiu-025",
+    "label": "A",
+    "text": "28",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-025-B",
+    "question_id": "tiu-025",
+    "label": "B",
+    "text": "30",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-025-C",
+    "question_id": "tiu-025",
+    "label": "C",
+    "text": "26",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-025-D",
+    "question_id": "tiu-025",
+    "label": "D",
+    "text": "32",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-025-E",
+    "question_id": "tiu-025",
+    "label": "E",
+    "text": "24",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-026-A",
+    "question_id": "tiu-026",
+    "label": "A",
+    "text": "33",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-026-B",
+    "question_id": "tiu-026",
+    "label": "B",
+    "text": "35",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-026-C",
+    "question_id": "tiu-026",
+    "label": "C",
+    "text": "31",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-026-D",
+    "question_id": "tiu-026",
+    "label": "D",
+    "text": "37",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-026-E",
+    "question_id": "tiu-026",
+    "label": "E",
+    "text": "29",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-027-A",
+    "question_id": "tiu-027",
+    "label": "A",
+    "text": "38",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-027-B",
+    "question_id": "tiu-027",
+    "label": "B",
+    "text": "40",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-027-C",
+    "question_id": "tiu-027",
+    "label": "C",
+    "text": "36",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-027-D",
+    "question_id": "tiu-027",
+    "label": "D",
+    "text": "42",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-027-E",
+    "question_id": "tiu-027",
+    "label": "E",
+    "text": "34",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-028-A",
+    "question_id": "tiu-028",
+    "label": "A",
+    "text": "34",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-028-B",
+    "question_id": "tiu-028",
+    "label": "B",
+    "text": "36",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-028-C",
+    "question_id": "tiu-028",
+    "label": "C",
+    "text": "32",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-028-D",
+    "question_id": "tiu-028",
+    "label": "D",
+    "text": "38",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-028-E",
+    "question_id": "tiu-028",
+    "label": "E",
+    "text": "30",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-029-A",
+    "question_id": "tiu-029",
+    "label": "A",
+    "text": "11",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-029-B",
+    "question_id": "tiu-029",
+    "label": "B",
+    "text": "13",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-029-C",
+    "question_id": "tiu-029",
+    "label": "C",
+    "text": "9",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-029-D",
+    "question_id": "tiu-029",
+    "label": "D",
+    "text": "15",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-029-E",
+    "question_id": "tiu-029",
+    "label": "E",
+    "text": "7",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-030-A",
+    "question_id": "tiu-030",
+    "label": "A",
+    "text": "16",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-030-B",
+    "question_id": "tiu-030",
+    "label": "B",
+    "text": "18",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-030-C",
+    "question_id": "tiu-030",
+    "label": "C",
+    "text": "14",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-030-D",
+    "question_id": "tiu-030",
+    "label": "D",
+    "text": "20",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-030-E",
+    "question_id": "tiu-030",
+    "label": "E",
+    "text": "12",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-031-A",
+    "question_id": "tiu-031",
+    "label": "A",
+    "text": "21",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-031-B",
+    "question_id": "tiu-031",
+    "label": "B",
+    "text": "23",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-031-C",
+    "question_id": "tiu-031",
+    "label": "C",
+    "text": "19",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-031-D",
+    "question_id": "tiu-031",
+    "label": "D",
+    "text": "25",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-031-E",
+    "question_id": "tiu-031",
+    "label": "E",
+    "text": "17",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-032-A",
+    "question_id": "tiu-032",
+    "label": "A",
+    "text": "26",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-032-B",
+    "question_id": "tiu-032",
+    "label": "B",
+    "text": "28",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-032-C",
+    "question_id": "tiu-032",
+    "label": "C",
+    "text": "24",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-032-D",
+    "question_id": "tiu-032",
+    "label": "D",
+    "text": "30",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-032-E",
+    "question_id": "tiu-032",
+    "label": "E",
+    "text": "22",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-033-A",
+    "question_id": "tiu-033",
+    "label": "A",
+    "text": "31",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-033-B",
+    "question_id": "tiu-033",
+    "label": "B",
+    "text": "33",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-033-C",
+    "question_id": "tiu-033",
+    "label": "C",
+    "text": "29",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-033-D",
+    "question_id": "tiu-033",
+    "label": "D",
+    "text": "35",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-033-E",
+    "question_id": "tiu-033",
+    "label": "E",
+    "text": "27",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-034-A",
+    "question_id": "tiu-034",
+    "label": "A",
+    "text": "36",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-034-B",
+    "question_id": "tiu-034",
+    "label": "B",
+    "text": "38",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-034-C",
+    "question_id": "tiu-034",
+    "label": "C",
+    "text": "34",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-034-D",
+    "question_id": "tiu-034",
+    "label": "D",
+    "text": "40",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-034-E",
+    "question_id": "tiu-034",
+    "label": "E",
+    "text": "32",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-035-A",
+    "question_id": "tiu-035",
+    "label": "A",
+    "text": "41",
+    "score_weight": 5,
+    "is_correct": true
+  },
+  {
+    "id": "tiu-035-B",
+    "question_id": "tiu-035",
+    "label": "B",
+    "text": "43",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-035-C",
+    "question_id": "tiu-035",
+    "label": "C",
+    "text": "39",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-035-D",
+    "question_id": "tiu-035",
+    "label": "D",
+    "text": "45",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tiu-035-E",
+    "question_id": "tiu-035",
+    "label": "E",
+    "text": "37",
+    "score_weight": 0,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-001-A",
+    "question_id": "tkp-001",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-001-B",
+    "question_id": "tkp-001",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-001-C",
+    "question_id": "tkp-001",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-001-D",
+    "question_id": "tkp-001",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-001-E",
+    "question_id": "tkp-001",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-002-A",
+    "question_id": "tkp-002",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-002-B",
+    "question_id": "tkp-002",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-002-C",
+    "question_id": "tkp-002",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-002-D",
+    "question_id": "tkp-002",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-002-E",
+    "question_id": "tkp-002",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-003-A",
+    "question_id": "tkp-003",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-003-B",
+    "question_id": "tkp-003",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-003-C",
+    "question_id": "tkp-003",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-003-D",
+    "question_id": "tkp-003",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-003-E",
+    "question_id": "tkp-003",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-004-A",
+    "question_id": "tkp-004",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-004-B",
+    "question_id": "tkp-004",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-004-C",
+    "question_id": "tkp-004",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-004-D",
+    "question_id": "tkp-004",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-004-E",
+    "question_id": "tkp-004",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-005-A",
+    "question_id": "tkp-005",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-005-B",
+    "question_id": "tkp-005",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-005-C",
+    "question_id": "tkp-005",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-005-D",
+    "question_id": "tkp-005",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-005-E",
+    "question_id": "tkp-005",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-006-A",
+    "question_id": "tkp-006",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-006-B",
+    "question_id": "tkp-006",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-006-C",
+    "question_id": "tkp-006",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-006-D",
+    "question_id": "tkp-006",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-006-E",
+    "question_id": "tkp-006",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-007-A",
+    "question_id": "tkp-007",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-007-B",
+    "question_id": "tkp-007",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-007-C",
+    "question_id": "tkp-007",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-007-D",
+    "question_id": "tkp-007",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-007-E",
+    "question_id": "tkp-007",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-008-A",
+    "question_id": "tkp-008",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-008-B",
+    "question_id": "tkp-008",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-008-C",
+    "question_id": "tkp-008",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-008-D",
+    "question_id": "tkp-008",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-008-E",
+    "question_id": "tkp-008",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-009-A",
+    "question_id": "tkp-009",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-009-B",
+    "question_id": "tkp-009",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-009-C",
+    "question_id": "tkp-009",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-009-D",
+    "question_id": "tkp-009",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-009-E",
+    "question_id": "tkp-009",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-010-A",
+    "question_id": "tkp-010",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-010-B",
+    "question_id": "tkp-010",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-010-C",
+    "question_id": "tkp-010",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-010-D",
+    "question_id": "tkp-010",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-010-E",
+    "question_id": "tkp-010",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-011-A",
+    "question_id": "tkp-011",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-011-B",
+    "question_id": "tkp-011",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-011-C",
+    "question_id": "tkp-011",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-011-D",
+    "question_id": "tkp-011",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-011-E",
+    "question_id": "tkp-011",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-012-A",
+    "question_id": "tkp-012",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-012-B",
+    "question_id": "tkp-012",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-012-C",
+    "question_id": "tkp-012",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-012-D",
+    "question_id": "tkp-012",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-012-E",
+    "question_id": "tkp-012",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-013-A",
+    "question_id": "tkp-013",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-013-B",
+    "question_id": "tkp-013",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-013-C",
+    "question_id": "tkp-013",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-013-D",
+    "question_id": "tkp-013",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-013-E",
+    "question_id": "tkp-013",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-014-A",
+    "question_id": "tkp-014",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-014-B",
+    "question_id": "tkp-014",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-014-C",
+    "question_id": "tkp-014",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-014-D",
+    "question_id": "tkp-014",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-014-E",
+    "question_id": "tkp-014",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-015-A",
+    "question_id": "tkp-015",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-015-B",
+    "question_id": "tkp-015",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-015-C",
+    "question_id": "tkp-015",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-015-D",
+    "question_id": "tkp-015",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-015-E",
+    "question_id": "tkp-015",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-016-A",
+    "question_id": "tkp-016",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-016-B",
+    "question_id": "tkp-016",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-016-C",
+    "question_id": "tkp-016",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-016-D",
+    "question_id": "tkp-016",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-016-E",
+    "question_id": "tkp-016",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-017-A",
+    "question_id": "tkp-017",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-017-B",
+    "question_id": "tkp-017",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-017-C",
+    "question_id": "tkp-017",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-017-D",
+    "question_id": "tkp-017",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-017-E",
+    "question_id": "tkp-017",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-018-A",
+    "question_id": "tkp-018",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-018-B",
+    "question_id": "tkp-018",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-018-C",
+    "question_id": "tkp-018",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-018-D",
+    "question_id": "tkp-018",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-018-E",
+    "question_id": "tkp-018",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-019-A",
+    "question_id": "tkp-019",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-019-B",
+    "question_id": "tkp-019",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-019-C",
+    "question_id": "tkp-019",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-019-D",
+    "question_id": "tkp-019",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-019-E",
+    "question_id": "tkp-019",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-020-A",
+    "question_id": "tkp-020",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-020-B",
+    "question_id": "tkp-020",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-020-C",
+    "question_id": "tkp-020",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-020-D",
+    "question_id": "tkp-020",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-020-E",
+    "question_id": "tkp-020",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-021-A",
+    "question_id": "tkp-021",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-021-B",
+    "question_id": "tkp-021",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-021-C",
+    "question_id": "tkp-021",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-021-D",
+    "question_id": "tkp-021",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-021-E",
+    "question_id": "tkp-021",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-022-A",
+    "question_id": "tkp-022",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-022-B",
+    "question_id": "tkp-022",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-022-C",
+    "question_id": "tkp-022",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-022-D",
+    "question_id": "tkp-022",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-022-E",
+    "question_id": "tkp-022",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-023-A",
+    "question_id": "tkp-023",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-023-B",
+    "question_id": "tkp-023",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-023-C",
+    "question_id": "tkp-023",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-023-D",
+    "question_id": "tkp-023",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-023-E",
+    "question_id": "tkp-023",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-024-A",
+    "question_id": "tkp-024",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-024-B",
+    "question_id": "tkp-024",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-024-C",
+    "question_id": "tkp-024",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-024-D",
+    "question_id": "tkp-024",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-024-E",
+    "question_id": "tkp-024",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-025-A",
+    "question_id": "tkp-025",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-025-B",
+    "question_id": "tkp-025",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-025-C",
+    "question_id": "tkp-025",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-025-D",
+    "question_id": "tkp-025",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-025-E",
+    "question_id": "tkp-025",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-026-A",
+    "question_id": "tkp-026",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-026-B",
+    "question_id": "tkp-026",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-026-C",
+    "question_id": "tkp-026",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-026-D",
+    "question_id": "tkp-026",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-026-E",
+    "question_id": "tkp-026",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-027-A",
+    "question_id": "tkp-027",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-027-B",
+    "question_id": "tkp-027",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-027-C",
+    "question_id": "tkp-027",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-027-D",
+    "question_id": "tkp-027",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-027-E",
+    "question_id": "tkp-027",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-028-A",
+    "question_id": "tkp-028",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-028-B",
+    "question_id": "tkp-028",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-028-C",
+    "question_id": "tkp-028",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-028-D",
+    "question_id": "tkp-028",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-028-E",
+    "question_id": "tkp-028",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-029-A",
+    "question_id": "tkp-029",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-029-B",
+    "question_id": "tkp-029",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-029-C",
+    "question_id": "tkp-029",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-029-D",
+    "question_id": "tkp-029",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-029-E",
+    "question_id": "tkp-029",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-030-A",
+    "question_id": "tkp-030",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-030-B",
+    "question_id": "tkp-030",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-030-C",
+    "question_id": "tkp-030",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-030-D",
+    "question_id": "tkp-030",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-030-E",
+    "question_id": "tkp-030",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-031-A",
+    "question_id": "tkp-031",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-031-B",
+    "question_id": "tkp-031",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-031-C",
+    "question_id": "tkp-031",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-031-D",
+    "question_id": "tkp-031",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-031-E",
+    "question_id": "tkp-031",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-032-A",
+    "question_id": "tkp-032",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-032-B",
+    "question_id": "tkp-032",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-032-C",
+    "question_id": "tkp-032",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-032-D",
+    "question_id": "tkp-032",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-032-E",
+    "question_id": "tkp-032",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-033-A",
+    "question_id": "tkp-033",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-033-B",
+    "question_id": "tkp-033",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-033-C",
+    "question_id": "tkp-033",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-033-D",
+    "question_id": "tkp-033",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-033-E",
+    "question_id": "tkp-033",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-034-A",
+    "question_id": "tkp-034",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-034-B",
+    "question_id": "tkp-034",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-034-C",
+    "question_id": "tkp-034",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-034-D",
+    "question_id": "tkp-034",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-034-E",
+    "question_id": "tkp-034",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-035-A",
+    "question_id": "tkp-035",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-035-B",
+    "question_id": "tkp-035",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-035-C",
+    "question_id": "tkp-035",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-035-D",
+    "question_id": "tkp-035",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-035-E",
+    "question_id": "tkp-035",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-036-A",
+    "question_id": "tkp-036",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-036-B",
+    "question_id": "tkp-036",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-036-C",
+    "question_id": "tkp-036",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-036-D",
+    "question_id": "tkp-036",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-036-E",
+    "question_id": "tkp-036",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-037-A",
+    "question_id": "tkp-037",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-037-B",
+    "question_id": "tkp-037",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-037-C",
+    "question_id": "tkp-037",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-037-D",
+    "question_id": "tkp-037",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-037-E",
+    "question_id": "tkp-037",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-038-A",
+    "question_id": "tkp-038",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-038-B",
+    "question_id": "tkp-038",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-038-C",
+    "question_id": "tkp-038",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-038-D",
+    "question_id": "tkp-038",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-038-E",
+    "question_id": "tkp-038",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-039-A",
+    "question_id": "tkp-039",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-039-B",
+    "question_id": "tkp-039",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-039-C",
+    "question_id": "tkp-039",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-039-D",
+    "question_id": "tkp-039",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-039-E",
+    "question_id": "tkp-039",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-040-A",
+    "question_id": "tkp-040",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-040-B",
+    "question_id": "tkp-040",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-040-C",
+    "question_id": "tkp-040",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-040-D",
+    "question_id": "tkp-040",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-040-E",
+    "question_id": "tkp-040",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-041-A",
+    "question_id": "tkp-041",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-041-B",
+    "question_id": "tkp-041",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-041-C",
+    "question_id": "tkp-041",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-041-D",
+    "question_id": "tkp-041",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-041-E",
+    "question_id": "tkp-041",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-042-A",
+    "question_id": "tkp-042",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-042-B",
+    "question_id": "tkp-042",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-042-C",
+    "question_id": "tkp-042",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-042-D",
+    "question_id": "tkp-042",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-042-E",
+    "question_id": "tkp-042",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-043-A",
+    "question_id": "tkp-043",
+    "label": "A",
+    "text": "Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-043-B",
+    "question_id": "tkp-043",
+    "label": "B",
+    "text": "Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-043-C",
+    "question_id": "tkp-043",
+    "label": "C",
+    "text": "Meminta rekan membantu sambil menjaga urutan layanan",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-043-D",
+    "question_id": "tkp-043",
+    "label": "D",
+    "text": "Menolak tanpa penjelasan agar antrean cepat",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-043-E",
+    "question_id": "tkp-043",
+    "label": "E",
+    "text": "Mengabaikan dan melanjutkan pekerjaan lain",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-044-A",
+    "question_id": "tkp-044",
+    "label": "A",
+    "text": "Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-044-B",
+    "question_id": "tkp-044",
+    "label": "B",
+    "text": "Mengajak tim berdiskusi singkat dan mencatat keputusan",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-044-C",
+    "question_id": "tkp-044",
+    "label": "C",
+    "text": "Meminta atasan menetapkan prioritas",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-044-D",
+    "question_id": "tkp-044",
+    "label": "D",
+    "text": "Memilih cara sendiri tanpa memberi kabar",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-044-E",
+    "question_id": "tkp-044",
+    "label": "E",
+    "text": "Menunda seluruh pekerjaan",
+    "score_weight": 1,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-045-A",
+    "question_id": "tkp-045",
+    "label": "A",
+    "text": "Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi",
+    "score_weight": 5,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-045-B",
+    "question_id": "tkp-045",
+    "label": "B",
+    "text": "Menghubungi pengirim dan meminta koreksi dengan bukti",
+    "score_weight": 4,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-045-C",
+    "question_id": "tkp-045",
+    "label": "C",
+    "text": "Menyimpan tautan untuk dilaporkan ke penanggung jawab",
+    "score_weight": 3,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-045-D",
+    "question_id": "tkp-045",
+    "label": "D",
+    "text": "Meneruskan agar orang lain menilai",
+    "score_weight": 2,
+    "is_correct": false
+  },
+  {
+    "id": "tkp-045-E",
+    "question_id": "tkp-045",
+    "label": "E",
+    "text": "Membalas dengan informasi yang belum dicek",
+    "score_weight": 1,
+    "is_correct": false
+  }
+]

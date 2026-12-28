@@ -1,0 +1,18 @@
+[
+  {
+    "id": "learn-cat-civic",
+    "code": "TWK",
+    "name": "Wawasan Kebangsaan",
+    "slug": "wawasan-kebangsaan",
+    "is_active": true,
+    "sort_order": 1
+  },
+  {
+    "id": "learn-cat-values",
+    "code": "ASN",
+    "name": "Nilai dan Pelayanan ASN",
+    "slug": "nilai-pelayanan-asn",
+    "is_active": true,
+    "sort_order": 2
+  }
+]

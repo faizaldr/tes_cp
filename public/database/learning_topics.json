@@ -1,0 +1,18 @@
+[
+  {
+    "id": "topic-pancasila",
+    "learning_category_id": "learn-cat-civic",
+    "code": "PANCASILA",
+    "title": "Nilai Pancasila",
+    "slug": "nilai-pancasila",
+    "is_active": true
+  },
+  {
+    "id": "topic-service",
+    "learning_category_id": "learn-cat-values",
+    "code": "PELAYANAN",
+    "title": "Pelayanan Publik",
+    "slug": "pelayanan-publik",
+    "is_active": true
+  }
+]

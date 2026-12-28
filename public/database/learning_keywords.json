@@ -1,0 +1,16 @@
+[
+  {
+    "id": "keyword-one",
+    "learning_material_id": "material-pancasila",
+    "keyword": "musyawarah",
+    "keyword_type": "primary",
+    "meaning": "Mencari keputusan bersama dengan menghormati pendapat."
+  },
+  {
+    "id": "keyword-two",
+    "learning_material_id": "material-integrity",
+    "keyword": "akuntabilitas",
+    "keyword_type": "primary",
+    "meaning": "Kesediaan menjelaskan dan mempertanggungjawabkan tindakan."
+  }
+]

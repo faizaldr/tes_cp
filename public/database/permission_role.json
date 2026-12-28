@@ -1,0 +1,12 @@
+[
+  {
+    "id": "pr-reviewer",
+    "role_id": "role-reviewer",
+    "permission_id": "permission-review"
+  },
+  {
+    "id": "pr-admin",
+    "role_id": "role-admin",
+    "permission_id": "permission-manage"
+  }
+]

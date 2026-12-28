@@ -1,0 +1,125 @@
+[
+  {
+    "id": "qcat-TWK",
+    "code": "TWK",
+    "name": "TWK",
+    "type": "main",
+    "parent_id": null,
+    "is_active": true,
+    "sort_order": 1
+  },
+  {
+    "id": "qcat-TIU",
+    "code": "TIU",
+    "name": "TIU",
+    "type": "main",
+    "parent_id": null,
+    "is_active": true,
+    "sort_order": 2
+  },
+  {
+    "id": "qcat-TKP",
+    "code": "TKP",
+    "name": "TKP",
+    "type": "main",
+    "parent_id": null,
+    "is_active": true,
+    "sort_order": 3
+  },
+  {
+    "id": "qsub-1",
+    "code": "TWK-1",
+    "name": "Nasionalisme",
+    "type": "subcategory",
+    "parent_id": "qcat-TWK",
+    "is_active": true
+  },
+  {
+    "id": "qsub-2",
+    "code": "TWK-2",
+    "name": "Integritas",
+    "type": "subcategory",
+    "parent_id": "qcat-TWK",
+    "is_active": true
+  },
+  {
+    "id": "qsub-3",
+    "code": "TWK-3",
+    "name": "Pilar Negara",
+    "type": "subcategory",
+    "parent_id": "qcat-TWK",
+    "is_active": true
+  },
+  {
+    "id": "qsub-4",
+    "code": "TWK-4",
+    "name": "UUD 1945",
+    "type": "subcategory",
+    "parent_id": "qcat-TWK",
+    "is_active": true
+  },
+  {
+    "id": "qsub-5",
+    "code": "TIU-5",
+    "name": "Analogi",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-6",
+    "code": "TIU-6",
+    "name": "Deret Angka",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-7",
+    "code": "TIU-7",
+    "name": "Berhitung",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-8",
+    "code": "TIU-8",
+    "name": "Penalaran",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-9",
+    "code": "TKP-9",
+    "name": "Pelayanan Publik",
+    "type": "subcategory",
+    "parent_id": "qcat-TKP",
+    "is_active": true
+  },
+  {
+    "id": "qsub-10",
+    "code": "TKP-10",
+    "name": "Profesionalisme",
+    "type": "subcategory",
+    "parent_id": "qcat-TKP",
+    "is_active": true
+  },
+  {
+    "id": "qsub-11",
+    "code": "TKP-11",
+    "name": "Jejaring Kerja",
+    "type": "subcategory",
+    "parent_id": "qcat-TKP",
+    "is_active": true
+  },
+  {
+    "id": "qsub-12",
+    "code": "TKP-12",
+    "name": "Sosial Budaya",
+    "type": "subcategory",
+    "parent_id": "qcat-TKP",
+    "is_active": true
+  }
+]

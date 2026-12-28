@@ -1,0 +1,16 @@
+[
+  {
+    "id": "config-2026-demo",
+    "version_code": "DEMO-SKD-2026",
+    "title": "Simulasi SKD CPNS 2026",
+    "regulation_reference": "Konfigurasi demonstrasi; periksa peraturan resmi terbaru",
+    "twk_count": 30,
+    "tiu_count": 35,
+    "tkp_count": 45,
+    "total_questions": 110,
+    "max_score": 550,
+    "default_duration_minutes": 100,
+    "disability_blind_duration_minutes": 130,
+    "is_active": true
+  }
+]

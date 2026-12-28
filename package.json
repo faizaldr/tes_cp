@@ -1,0 +1,48 @@
+{
+  "name": "cpns-cat-2026-static-spa",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "predev": "node scripts/generate-seed.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/generate-seed.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pretest": "node scripts/generate-seed.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "validate:seed": "node scripts/validate-json.mjs",
+    "db:generate": "node scripts/generate-seed.mjs",
+    "db:reset": "node scripts/reset-database.mjs",
+    "db:convert": "node scripts/convert-database.mjs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "5.2.2",
+    "@tanstack/react-table": "8.21.3",
+    "lucide-react": "0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "7.71.1",
+    "react-router-dom": "7.18.8",
+    "recharts": "3.8.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.2",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "9.39.1",
+    "globals": "16.5.0",
+    "jsdom": "27.3.0",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

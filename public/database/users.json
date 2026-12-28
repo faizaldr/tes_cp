@@ -1,0 +1,29 @@
+[
+  {
+    "id": "demo-admin",
+    "name": "Admin Demo",
+    "email": "admin@cat.local",
+    "role_id": "role-admin",
+    "role": "admin",
+    "is_active": true,
+    "is_demo": true
+  },
+  {
+    "id": "demo-reviewer",
+    "name": "Reviewer Demo",
+    "email": "reviewer@cat.local",
+    "role_id": "role-reviewer",
+    "role": "reviewer",
+    "is_active": true,
+    "is_demo": true
+  },
+  {
+    "id": "demo-participant",
+    "name": "Peserta Demo",
+    "email": "peserta@cat.local",
+    "role_id": "role-participant",
+    "role": "participant",
+    "is_active": true,
+    "is_demo": true
+  }
+]

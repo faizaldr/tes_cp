@@ -1,0 +1,12 @@
+[
+  {
+    "id": "permission-review",
+    "name": "question.review",
+    "display_name": "Review soal"
+  },
+  {
+    "id": "permission-manage",
+    "name": "content.manage",
+    "display_name": "Kelola data demo"
+  }
+]

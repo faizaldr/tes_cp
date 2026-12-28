@@ -1,0 +1,9 @@
+[
+  {
+    "id": "session-demo",
+    "exam_schedule_id": "schedule-demo",
+    "session_code": "DEMO-OPEN",
+    "title": "Sesi terbuka (demo)",
+    "status": "open"
+  }
+]

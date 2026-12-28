@@ -1,0 +1,17 @@
+[
+  {
+    "id": "role-admin",
+    "name": "admin",
+    "display_name": "Administrator"
+  },
+  {
+    "id": "role-reviewer",
+    "name": "reviewer",
+    "display_name": "Reviewer"
+  },
+  {
+    "id": "role-participant",
+    "name": "participant",
+    "display_name": "Peserta"
+  }
+]

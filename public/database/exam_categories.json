@@ -1,0 +1,79 @@
+[
+  {
+    "id": "cat-umum",
+    "code": "umum",
+    "name": "Kebutuhan Umum",
+    "min_twk": 65,
+    "min_tiu": 80,
+    "min_tkp": 166,
+    "min_cumulative": null,
+    "duration_minutes": 100,
+    "is_active": true
+  },
+  {
+    "id": "cat-cum-laude",
+    "code": "cum_laude",
+    "name": "Lulusan Terbaik (Cum Laude)",
+    "min_twk": null,
+    "min_tiu": 85,
+    "min_tkp": null,
+    "min_cumulative": 311,
+    "duration_minutes": 100,
+    "is_active": true
+  },
+  {
+    "id": "cat-diaspora",
+    "code": "diaspora",
+    "name": "Diaspora",
+    "min_twk": null,
+    "min_tiu": 85,
+    "min_tkp": null,
+    "min_cumulative": 311,
+    "duration_minutes": 100,
+    "is_active": true
+  },
+  {
+    "id": "cat-disabilitas",
+    "code": "disabilitas",
+    "name": "Penyandang Disabilitas",
+    "min_twk": null,
+    "min_tiu": 60,
+    "min_tkp": null,
+    "min_cumulative": 286,
+    "duration_minutes": 100,
+    "is_active": true
+  },
+  {
+    "id": "cat-netra",
+    "code": "disabilitas_netra",
+    "name": "Disabilitas Sensorik Netra",
+    "min_twk": null,
+    "min_tiu": 60,
+    "min_tkp": null,
+    "min_cumulative": 286,
+    "duration_minutes": 130,
+    "is_active": true
+  },
+  {
+    "id": "cat-papua",
+    "code": "putra_papua",
+    "name": "Putra/Putri Papua",
+    "min_twk": null,
+    "min_tiu": 60,
+    "min_tkp": null,
+    "min_cumulative": 286,
+    "duration_minutes": 100,
+    "is_active": true
+  },
+  {
+    "id": "cat-atlet",
+    "code": "olahragawan",
+    "name": "Olahragawan Berprestasi",
+    "min_twk": null,
+    "min_tiu": null,
+    "min_tkp": null,
+    "min_cumulative": null,
+    "duration_minutes": 100,
+    "is_active": true
+  }
+]

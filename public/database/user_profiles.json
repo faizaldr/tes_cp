@@ -1,0 +1,32 @@
+[
+  {
+    "id": "profile-demo-admin",
+    "user_id": "demo-admin",
+    "exam_category": "umum",
+    "phone": "",
+    "nik": "",
+    "education_level": "S1",
+    "target_formation": "",
+    "is_visually_impaired": false
+  },
+  {
+    "id": "profile-demo-reviewer",
+    "user_id": "demo-reviewer",
+    "exam_category": "umum",
+    "phone": "",
+    "nik": "",
+    "education_level": "S1",
+    "target_formation": "",
+    "is_visually_impaired": false
+  },
+  {
+    "id": "profile-demo-participant",
+    "user_id": "demo-participant",
+    "exam_category": "umum",
+    "phone": "",
+    "nik": "",
+    "education_level": "S1",
+    "target_formation": "",
+    "is_visually_impaired": false
+  }
+]
