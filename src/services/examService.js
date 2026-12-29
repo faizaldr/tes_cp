@@ -43,7 +43,16 @@ export async function startAttempt(userId, { now = Date.now() } = {}) {
   for (const [type, count] of Object.entries(counts)) {
     const pool = allQuestions.filter((item) => item.category === type);
     if (pool.length < count) throw new Error(`Soal ${type} belum cukup untuk komposisi simulasi.`);
-    chosen.push(...pool.slice(0, count));
+    if (pool.length > count) {
+      const shuffled = [...pool];
+      for (let i = shuffled.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
+      chosen.push(...shuffled.slice(0, count));
+    } else {
+      chosen.push(...pool);
+    }
   }
   const snapshot = chosen.map((question, index) => ({
     question_id: question.id, number: index + 1, category: question.category, subcategory: question.subcategory,

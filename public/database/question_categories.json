@@ -45,7 +45,7 @@
   {
     "id": "qsub-3",
     "code": "TWK-3",
-    "name": "Pilar Negara",
+    "name": "Bela Negara",
     "type": "subcategory",
     "parent_id": "qcat-TWK",
     "is_active": true
@@ -53,23 +53,23 @@
   {
     "id": "qsub-4",
     "code": "TWK-4",
-    "name": "UUD 1945",
+    "name": "Empat Konsensus Kebangsaan",
     "type": "subcategory",
     "parent_id": "qcat-TWK",
     "is_active": true
   },
   {
     "id": "qsub-5",
-    "code": "TIU-5",
-    "name": "Analogi",
+    "code": "TWK-5",
+    "name": "Bahasa Indonesia",
     "type": "subcategory",
-    "parent_id": "qcat-TIU",
+    "parent_id": "qcat-TWK",
     "is_active": true
   },
   {
     "id": "qsub-6",
     "code": "TIU-6",
-    "name": "Deret Angka",
+    "name": "Penalaran Induktif",
     "type": "subcategory",
     "parent_id": "qcat-TIU",
     "is_active": true
@@ -77,7 +77,7 @@
   {
     "id": "qsub-7",
     "code": "TIU-7",
-    "name": "Berhitung",
+    "name": "Silogisme",
     "type": "subcategory",
     "parent_id": "qcat-TIU",
     "is_active": true
@@ -85,39 +85,87 @@
   {
     "id": "qsub-8",
     "code": "TIU-8",
-    "name": "Penalaran",
+    "name": "Penalaran Analitis",
     "type": "subcategory",
     "parent_id": "qcat-TIU",
     "is_active": true
   },
   {
     "id": "qsub-9",
-    "code": "TKP-9",
+    "code": "TIU-9",
+    "name": "Berhitung",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-10",
+    "code": "TIU-10",
+    "name": "Deret Angka",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-11",
+    "code": "TIU-11",
+    "name": "Perbandingan Kuantitatif",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-12",
+    "code": "TIU-12",
+    "name": "Soal Cerita",
+    "type": "subcategory",
+    "parent_id": "qcat-TIU",
+    "is_active": true
+  },
+  {
+    "id": "qsub-13",
+    "code": "TKP-13",
     "name": "Pelayanan Publik",
     "type": "subcategory",
     "parent_id": "qcat-TKP",
     "is_active": true
   },
   {
-    "id": "qsub-10",
-    "code": "TKP-10",
-    "name": "Profesionalisme",
-    "type": "subcategory",
-    "parent_id": "qcat-TKP",
-    "is_active": true
-  },
-  {
-    "id": "qsub-11",
-    "code": "TKP-11",
+    "id": "qsub-14",
+    "code": "TKP-14",
     "name": "Jejaring Kerja",
     "type": "subcategory",
     "parent_id": "qcat-TKP",
     "is_active": true
   },
   {
-    "id": "qsub-12",
-    "code": "TKP-12",
+    "id": "qsub-15",
+    "code": "TKP-15",
     "name": "Sosial Budaya",
+    "type": "subcategory",
+    "parent_id": "qcat-TKP",
+    "is_active": true
+  },
+  {
+    "id": "qsub-16",
+    "code": "TKP-16",
+    "name": "Adaptasi terhadap Perkembangan TIK",
+    "type": "subcategory",
+    "parent_id": "qcat-TKP",
+    "is_active": true
+  },
+  {
+    "id": "qsub-17",
+    "code": "TKP-17",
+    "name": "Profesionalisme",
+    "type": "subcategory",
+    "parent_id": "qcat-TKP",
+    "is_active": true
+  },
+  {
+    "id": "qsub-18",
+    "code": "TKP-18",
+    "name": "Anti Radikalisme",
     "type": "subcategory",
     "parent_id": "qcat-TKP",
     "is_active": true

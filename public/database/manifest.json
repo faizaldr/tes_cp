@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "seedVersion": "2026.1",
+  "seedVersion": "2026.2-300q",
   "tables": [
     "users",
     "password_reset_tokens",
@@ -50,5 +50,5 @@
     "learning_content_versions",
     "ai_learning_generations"
   ],
-  "dataset": "Synthetic local demonstration data; not official BKN content."
+  "dataset": "Curated 300-question SKD CPNS study bank (80 TWK, 100 TIU, 120 TKP) aligned with KepmenPANRB 674/2026 & 321/2024; independent study aid, not official BKN content."
 }

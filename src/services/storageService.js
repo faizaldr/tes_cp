@@ -1,5 +1,5 @@
 const prefix = import.meta.env?.VITE_STORAGE_PREFIX || 'cpns-cat-2026';
-export const DATABASE_KEY = `${prefix}:database:v1`;
+export const DATABASE_KEY = `${prefix}:database:v2`;
 export const AUTH_SESSION_KEY = `${prefix}:session:v1`;
 
 export function readStorage(key, storage = globalThis.localStorage) {

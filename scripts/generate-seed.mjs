@@ -1,6 +1,9 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { twkQuestions } from './questions/twk.mjs';
+import { tiuQuestions } from './questions/tiu.mjs';
+import { tkpQuestions } from './questions/tkp.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const output = resolve(root, 'public/database');
@@ -58,66 +61,91 @@ tables.exam_categories = [
 tables.question_categories = [
   ...['TWK', 'TIU', 'TKP'].map((type, idx) => ({ id: `qcat-${type}`, code: type, name: type, type: 'main', parent_id: null, is_active: true, sort_order: idx + 1 })),
   ...[
-    ['Nasionalisme', 'TWK'], ['Integritas', 'TWK'], ['Pilar Negara', 'TWK'], ['UUD 1945', 'TWK'],
-    ['Analogi', 'TIU'], ['Deret Angka', 'TIU'], ['Berhitung', 'TIU'], ['Penalaran', 'TIU'],
-    ['Pelayanan Publik', 'TKP'], ['Profesionalisme', 'TKP'], ['Jejaring Kerja', 'TKP'], ['Sosial Budaya', 'TKP']
+    ['Nasionalisme', 'TWK'],
+    ['Integritas', 'TWK'],
+    ['Bela Negara', 'TWK'],
+    ['Empat Konsensus Kebangsaan', 'TWK'],
+    ['Bahasa Indonesia', 'TWK'],
+    ['Penalaran Induktif', 'TIU'],
+    ['Silogisme', 'TIU'],
+    ['Penalaran Analitis', 'TIU'],
+    ['Berhitung', 'TIU'],
+    ['Deret Angka', 'TIU'],
+    ['Perbandingan Kuantitatif', 'TIU'],
+    ['Soal Cerita', 'TIU'],
+    ['Pelayanan Publik', 'TKP'],
+    ['Jejaring Kerja', 'TKP'],
+    ['Sosial Budaya', 'TKP'],
+    ['Adaptasi terhadap Perkembangan TIK', 'TKP'],
+    ['Profesionalisme', 'TKP'],
+    ['Anti Radikalisme', 'TKP']
   ].map(([name, type], idx) => ({ id: `qsub-${idx + 1}`, code: `${type}-${idx + 1}`, name, type: 'subcategory', parent_id: `qcat-${type}`, is_active: true }))
 ];
 
-const twkThemes = [
-  ['Pancasila', 'Dalam rapat warga, keputusan bersama tetap menghormati perbedaan. Sikap ini paling mencerminkan nilai …', ['Persatuan dalam keberagaman', 'Kepentingan pribadi', 'Pemaksaan pendapat', 'Pengutamaan kelompok sendiri', 'Penghindaran musyawarah'], 0, 'Menghargai perbedaan dan menjaga persatuan sejalan dengan nilai kebangsaan.'],
-  ['UUD 1945', 'Pelayanan publik yang setara tanpa membedakan latar belakang warga mencerminkan prinsip …', ['Persamaan kedudukan warga', 'Pembatasan hak tanpa dasar', 'Diskriminasi administratif', 'Pelayanan berdasarkan kedekatan', 'Pengabaian kewajiban negara'], 0, 'Hak warga dan pelayanan publik harus dijalankan secara adil sesuai hukum.'],
-  ['Integritas', 'Seorang ASN menemukan kesalahan pada laporan yang telah ia kirim. Tindakan paling berintegritas adalah …', ['Mengakui dan segera memperbaiki kesalahan', 'Menyembunyikan laporan', 'Menyalahkan rekan', 'Menghapus bukti', 'Menunggu sampai diketahui orang lain'], 0, 'Integritas menuntut kejujuran, tanggung jawab, dan koreksi terbuka.'],
-  ['Nasionalisme', 'Ketika menerima tugas lintas daerah, aparatur sebaiknya …', ['Memberikan layanan setara kepada seluruh warga', 'Mendahulukan warga dari daerah asalnya', 'Menolak warga dari daerah lain', 'Mengutamakan kepentingan kelompok', 'Mengabaikan standar layanan'], 0, 'Nasionalisme dalam pelayanan publik mengutamakan kepentingan bangsa dan kesetaraan warga.'],
-  ['Bela Negara', 'Partisipasi warga dalam menjaga ketertiban lingkungan merupakan contoh …', ['Kontribusi bela negara sesuai peran warga', 'Pengambilalihan tugas pengadilan', 'Pembatasan hak orang lain', 'Pemisahan diri dari masyarakat', 'Pengabaian tanggung jawab sosial'], 0, 'Bela negara dilakukan sesuai kapasitas dan ketentuan hukum.']
-];
-const tiuTopics = ['Analogi', 'Deret Angka', 'Berhitung', 'Penalaran'];
-const tkpSituations = [
-  'Seorang warga datang dengan berkas yang belum lengkap menjelang batas waktu layanan.',
-  'Tim Anda harus menyelesaikan pekerjaan mendesak sementara dua anggota berbeda pendapat.',
-  'Anda menemukan informasi keliru beredar di grup kerja dan berpotensi membingungkan publik.',
-  'Warga penyandang disabilitas memerlukan bantuan akses untuk memperoleh layanan.',
-  'Rekan meminta Anda melewati prosedur agar proses terlihat lebih cepat.'
-];
-const tkpChoices = [
-  ['Mendengarkan kebutuhan, menjelaskan aturan, lalu membantu langkah yang sah', 'Menjelaskan kekurangan dengan sopan dan menawarkan kanal tindak lanjut', 'Meminta rekan membantu sambil menjaga urutan layanan', 'Menolak tanpa penjelasan agar antrean cepat', 'Mengabaikan dan melanjutkan pekerjaan lain'],
-  ['Menyepakati prioritas berbasis data dan membagi tindak lanjut bersama', 'Mengajak tim berdiskusi singkat dan mencatat keputusan', 'Meminta atasan menetapkan prioritas', 'Memilih cara sendiri tanpa memberi kabar', 'Menunda seluruh pekerjaan'],
-  ['Memeriksa sumber resmi lalu membagikan klarifikasi yang terverifikasi', 'Menghubungi pengirim dan meminta koreksi dengan bukti', 'Menyimpan tautan untuk dilaporkan ke penanggung jawab', 'Meneruskan agar orang lain menilai', 'Membalas dengan informasi yang belum dicek']
-];
+// PRNG deterministik (Mulberry32) agar pengacakan posisi jawaban A–E konsisten & merata
+function createRng(seedValue) {
+  let state = seedValue >>> 0;
+  return () => {
+    state = (state + 0x6D2B79F5) >>> 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffleWithRng(items, rng) {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rng() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+const rng = createRng(20260674);
 const questions = [];
 const questionOptions = [];
-for (let index = 0; index < 30; index += 1) {
-  const [subcategory, questionText, choices, correct, explanation] = twkThemes[index % twkThemes.length];
-  const id = `twk-${String(index + 1).padStart(3, '0')}`;
-  const options = choices.map((text, optionIndex) => ({
-    id: `${id}-${String.fromCharCode(65 + optionIndex)}`, label: String.fromCharCode(65 + optionIndex),
-    text, score_weight: optionIndex === correct ? 5 : 0, is_correct: optionIndex === correct
-  }));
-  questions.push({ id, question_code: `TWK-${String(index + 1).padStart(3, '0')}`, category: 'TWK', subcategory, difficulty: index % 3 === 0 ? 'easy' : 'medium', question_type: 'multiple_choice', question_text: `${questionText} (latihan ${index + 1})`, options, explanation, reference_source: 'Materi edukasi demonstrasi; verifikasi peraturan resmi.', status: 'published' });
-  questionOptions.push(...options.map((option) => ({ id: option.id, question_id: id, ...option })));
+
+function addCategoryQuestions(items, category, prefix, questionType) {
+  items.forEach((item, index) => {
+    const num = String(index + 1).padStart(3, '0');
+    const id = `${prefix}-${num}`;
+    const rawOptions = item.choices.map((text, optionIndex) => ({
+      text,
+      score_weight: category === 'TKP' ? 5 - optionIndex : (optionIndex === 0 ? 5 : 0),
+      is_correct: category === 'TKP' ? false : optionIndex === 0
+    }));
+    const shuffled = shuffleWithRng(rawOptions, rng);
+    const options = shuffled.map((option, optionIndex) => {
+      const label = String.fromCharCode(65 + optionIndex);
+      return {
+        id: `${id}-${label}`,
+        label,
+        text: option.text,
+        score_weight: option.score_weight,
+        is_correct: option.is_correct
+      };
+    });
+    questions.push({
+      id,
+      question_code: `${category}-${num}`,
+      category,
+      subcategory: item.subcategory,
+      difficulty: item.difficulty ?? 'medium',
+      question_type: questionType,
+      question_text: item.question_text,
+      options,
+      explanation: item.explanation,
+      reference_source: item.reference_source,
+      status: 'published'
+    });
+    questionOptions.push(...options.map((option) => ({ id: option.id, question_id: id, ...option })));
+  });
 }
-for (let index = 0; index < 35; index += 1) {
-  const id = `tiu-${String(index + 1).padStart(3, '0')}`;
-  const start = 2 + (index % 9);
-  const step = 2 + (index % 7);
-  const answer = start + step * 4;
-  const labels = [answer, answer + 2, answer - 2, answer + 4, answer - 4];
-  const options = labels.map((value, optionIndex) => ({
-    id: `${id}-${String.fromCharCode(65 + optionIndex)}`, label: String.fromCharCode(65 + optionIndex),
-    text: String(value), score_weight: optionIndex === 0 ? 5 : 0, is_correct: optionIndex === 0
-  }));
-  questions.push({ id, question_code: `TIU-${String(index + 1).padStart(3, '0')}`, category: 'TIU', subcategory: tiuTopics[index % tiuTopics.length], difficulty: index % 3 === 0 ? 'easy' : 'medium', question_type: 'multiple_choice', question_text: `Tentukan angka berikutnya: ${start}, ${start + step}, ${start + 2 * step}, ${start + 3 * step}, …`, options, explanation: `Pola bertambah ${step}; suku berikutnya adalah ${answer}.`, reference_source: 'Latihan numerik demonstrasi.', status: 'published' });
-  questionOptions.push(...options.map((option) => ({ id: option.id, question_id: id, ...option })));
-}
-for (let index = 0; index < 45; index += 1) {
-  const id = `tkp-${String(index + 1).padStart(3, '0')}`;
-  const choices = tkpChoices[index % tkpChoices.length].map((text, optionIndex) => ({
-    id: `${id}-${String.fromCharCode(65 + optionIndex)}`, label: String.fromCharCode(65 + optionIndex),
-    text, score_weight: 5 - optionIndex, is_correct: false
-  }));
-  questions.push({ id, question_code: `TKP-${String(index + 1).padStart(3, '0')}`, category: 'TKP', subcategory: ['Pelayanan Publik', 'Profesionalisme', 'Jejaring Kerja', 'Sosial Budaya'][index % 4], difficulty: 'medium', question_type: 'situational_judgment', question_text: tkpSituations[index % tkpSituations.length], options: choices, explanation: 'Nilai pilihan merepresentasikan kualitas respons pada latihan ini; pertimbangkan empati, integritas, kolaborasi, dan prosedur.', reference_source: 'Latihan situasional demonstrasi.', status: 'published' });
-  questionOptions.push(...choices.map((option) => ({ id: option.id, question_id: id, ...option })));
-}
+
+addCategoryQuestions(twkQuestions, 'TWK', 'twk', 'multiple_choice');
+addCategoryQuestions(tiuQuestions, 'TIU', 'tiu', 'multiple_choice');
+addCategoryQuestions(tkpQuestions, 'TKP', 'tkp', 'situational_judgment');
 tables.questions = questions;
 tables.question_options = questionOptions;
 tables.learning_categories = [
@@ -155,10 +183,15 @@ tables.learning_flashcards = [
 tables.exam_schedules = [{ id: 'schedule-demo', title: 'Latihan Mandiri SKD 2026', description: 'Sesi lokal terbuka untuk demonstrasi CAT.', is_active: true }];
 tables.exam_sessions = [{ id: 'session-demo', exam_schedule_id: 'schedule-demo', session_code: 'DEMO-OPEN', title: 'Sesi terbuka (demo)', status: 'open' }];
 
-const seed = { schemaVersion: 1, seedVersion: '2026.1', generatedAt: '2026-01-01T00:00:00.000Z', tables };
+const seed = { schemaVersion: 1, seedVersion: '2026.2-300q', generatedAt: '2026-12-29T00:00:00.000Z', tables };
 await mkdir(output, { recursive: true });
 await writeFile(resolve(output, 'seed.json'), `${JSON.stringify(seed, null, 2)}\n`);
-const manifest = { schemaVersion: seed.schemaVersion, seedVersion: seed.seedVersion, tables: tableNames, dataset: 'Synthetic local demonstration data; not official BKN content.' };
+const manifest = {
+  schemaVersion: seed.schemaVersion,
+  seedVersion: seed.seedVersion,
+  tables: tableNames,
+  dataset: 'Curated 300-question SKD CPNS study bank (80 TWK, 100 TIU, 120 TKP) aligned with KepmenPANRB 674/2026 & 321/2024; independent study aid, not official BKN content.'
+};
 await writeFile(resolve(output, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
 await Promise.all(tableNames.map((name) => writeFile(resolve(output, `${name}.json`), `${JSON.stringify(tables[name], null, 2)}\n`)));
-console.log(`Generated ${tableNames.length} table JSON files, including ${questions.length} synthetic demo questions.`);
+console.log(`Generated ${tableNames.length} table JSON files, including ${questions.length} varied CPNS questions (TWK=${twkQuestions.length}, TIU=${tiuQuestions.length}, TKP=${tkpQuestions.length}).`);
